@@ -2,7 +2,7 @@ city,country,websites_read,hotels_with_a_room_to_work_in,of_these_hold_12_people
 Amsterdam,Netherlands,65,19,9,3,2026-12-24,https://boutiqo.co/cities/amsterdam/where-to-stay/team-offsite
 Antwerp,Belgium,20,6,2,0,2026-12-24,https://boutiqo.co/cities/antwerp/where-to-stay/team-offsite
 Athens,Greece,65,17,4,0,2026-12-24,https://boutiqo.co/cities/athens/where-to-stay/team-offsite
-Barcelona,Spain,74,38,17,1,2026-12-24,https://boutiqo.co/cities/barcelona/where-to-stay/team-offsite
+Barcelona,Spain,74,38,19,1,2026-12-24,https://boutiqo.co/cities/barcelona/where-to-stay/team-offsite
 Basel,Switzerland,14,8,3,1,2026-12-24,https://boutiqo.co/cities/basel/where-to-stay/team-offsite
 Bath,United Kingdom,13,6,3,3,2026-12-24,https://boutiqo.co/cities/bath/where-to-stay/team-offsite
 Berlin,Germany,37,16,6,1,2026-12-24,https://boutiqo.co/cities/berlin/where-to-stay/team-offsite
@@ -11,10 +11,10 @@ Bologna,Italy,25,19,9,1,2026-12-24,https://boutiqo.co/cities/bologna/where-to-st
 Bordeaux,France,22,10,6,3,2026-12-24,https://boutiqo.co/cities/bordeaux/where-to-stay/team-offsite
 Bruges,Belgium,27,12,6,2,2026-12-24,https://boutiqo.co/cities/bruges/where-to-stay/team-offsite
 Brussels,Belgium,23,11,5,2,2026-12-24,https://boutiqo.co/cities/brussels/where-to-stay/team-offsite
-Budapest,Hungary,57,24,18,0,2026-12-24,https://boutiqo.co/cities/budapest/where-to-stay/team-offsite
-Cologne,Germany,38,17,8,5,2026-12-24,https://boutiqo.co/cities/cologne/where-to-stay/team-offsite
+Budapest,Hungary,57,24,19,0,2026-12-24,https://boutiqo.co/cities/budapest/where-to-stay/team-offsite
+Cologne,Germany,38,17,9,5,2026-12-24,https://boutiqo.co/cities/cologne/where-to-stay/team-offsite
 Copenhagen,Denmark,23,14,4,6,2026-12-24,https://boutiqo.co/cities/copenhagen/where-to-stay/team-offsite
-Dublin,Ireland,33,15,9,0,2026-12-24,https://boutiqo.co/cities/dublin/where-to-stay/team-offsite
+Dublin,Ireland,33,15,10,0,2026-12-24,https://boutiqo.co/cities/dublin/where-to-stay/team-offsite
 Dubrovnik,Croatia,19,4,2,0,2026-12-24,https://boutiqo.co/cities/dubrovnik/where-to-stay/team-offsite
 Edinburgh,United Kingdom,34,11,4,1,2026-12-24,https://boutiqo.co/cities/edinburgh/where-to-stay/team-offsite
 Florence,Italy,75,23,10,1,2026-12-24,https://boutiqo.co/cities/florence/where-to-stay/team-offsite
@@ -25,10 +25,10 @@ Helsinki,Finland,6,5,5,2,2026-12-24,https://boutiqo.co/cities/helsinki/where-to-
 Ibiza,Spain,20,3,1,0,2026-12-24,https://boutiqo.co/cities/ibiza/where-to-stay/team-offsite
 Krakow,Poland,46,29,17,2,2026-12-24,https://boutiqo.co/cities/krakow/where-to-stay/team-offsite
 Lake Como,Italy,24,7,2,0,2026-12-24,https://boutiqo.co/cities/lake-como/where-to-stay/team-offsite
-Lisbon,Portugal,76,24,11,0,2026-12-24,https://boutiqo.co/cities/lisbon/where-to-stay/team-offsite
+Lisbon,Portugal,76,24,12,0,2026-12-24,https://boutiqo.co/cities/lisbon/where-to-stay/team-offsite
 Ljubljana,Slovenia,15,7,4,0,2026-12-24,https://boutiqo.co/cities/ljubljana/where-to-stay/team-offsite
 London,United Kingdom,74,32,16,4,2026-12-24,https://boutiqo.co/cities/london/where-to-stay/team-offsite
-Lyon,France,24,13,6,0,2026-12-24,https://boutiqo.co/cities/lyon/where-to-stay/team-offsite
+Lyon,France,24,13,7,0,2026-12-24,https://boutiqo.co/cities/lyon/where-to-stay/team-offsite
 Madrid,Spain,31,17,4,0,2026-12-24,https://boutiqo.co/cities/madrid/where-to-stay/team-offsite
 Malaga,Spain,16,3,0,0,2026-12-24,https://boutiqo.co/cities/malaga/where-to-stay/team-offsite
 Marbella,Spain,12,2,2,0,2026-12-24,https://boutiqo.co/cities/marbella/where-to-stay/team-offsite
@@ -52,10 +52,10 @@ Santorini,Greece,41,1,1,0,2026-12-24,https://boutiqo.co/cities/santorini/where-t
 Seville,Spain,45,13,6,0,2026-12-24,https://boutiqo.co/cities/seville/where-to-stay/team-offsite
 Sorrento,Italy,44,8,2,0,2026-12-24,https://boutiqo.co/cities/sorrento/where-to-stay/team-offsite
 Split,Croatia,37,13,7,0,2026-12-24,https://boutiqo.co/cities/split/where-to-stay/team-offsite
-Stockholm,Sweden,20,13,9,0,2026-12-24,https://boutiqo.co/cities/stockholm/where-to-stay/team-offsite
+Stockholm,Sweden,20,13,10,0,2026-12-24,https://boutiqo.co/cities/stockholm/where-to-stay/team-offsite
 Tallinn,Estonia,16,9,4,3,2026-12-24,https://boutiqo.co/cities/tallinn/where-to-stay/team-offsite
 Valencia,Spain,15,2,0,0,2026-12-24,https://boutiqo.co/cities/valencia/where-to-stay/team-offsite
 Venice,Italy,76,15,2,0,2026-12-24,https://boutiqo.co/cities/venice/where-to-stay/team-offsite
 Verona,Italy,12,6,3,0,2026-12-24,https://boutiqo.co/cities/verona/where-to-stay/team-offsite
-Vienna,Austria,73,29,18,9,2026-12-24,https://boutiqo.co/cities/vienna/where-to-stay/team-offsite
+Vienna,Austria,73,29,19,9,2026-12-24,https://boutiqo.co/cities/vienna/where-to-stay/team-offsite
 Zurich,Switzerland,25,13,5,1,2026-12-24,https://boutiqo.co/cities/zurich/where-to-stay/team-offsite
