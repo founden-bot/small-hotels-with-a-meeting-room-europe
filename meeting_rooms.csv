@@ -18,7 +18,7 @@ Hotel Mercier,Amsterdam,Netherlands,The Lounge,,,,,yes,https://boutiqo.co/stays/
 Hotel V Fizeaustraat,Amsterdam,Netherlands,The Private,14,boardroom,96,yes,yes,https://boutiqo.co/stays/hotel-v-fizeaustraat-amsterdam
 Kapitein Anna,Amsterdam,Netherlands,,,,,,yes,https://boutiqo.co/stays/kapitein-anna-amsterdam
 Met Hotel Amsterdam,Amsterdam,Netherlands,Brainstorm Basement,,,,,yes,https://boutiqo.co/stays/met-hotel-amsterdam-amsterdam
-Met Hotel Amsterdam,Amsterdam,Netherlands,Boardroom,,,,,,https://boutiqo.co/stays/met-hotel-amsterdam-amsterdam
+Met Hotel Amsterdam,Amsterdam,Netherlands,Boardroom,12,boardroom,,,yes,https://boutiqo.co/stays/met-hotel-amsterdam-amsterdam
 The July - Boat & Co,Amsterdam,Netherlands,Dock Room,18,not stated,45,,,https://boutiqo.co/stays/the-july-boat-co-amsterdam
 The July - Boat & Co,Amsterdam,Netherlands,Penthouse,8,not stated,40,,,https://boutiqo.co/stays/the-july-boat-co-amsterdam
 "The Toren Amsterdam, by The Pavilions",Amsterdam,Netherlands,Meeting Room,10,not stated,,,,https://boutiqo.co/stays/the-toren-amsterdam-by-the-pavilions-amsterdam
@@ -74,7 +74,12 @@ Eurohotel Diagonal Port,Barcelona,Spain,Sert Hall,,,,,yes,https://boutiqo.co/sta
 Grand Hotel Central Barcelona,Barcelona,Spain,,,,25,,,https://boutiqo.co/stays/grand-hotel-central-barcelona-barcelona
 Grand Hotel Central Barcelona,Barcelona,Spain,,,,82,yes,,https://boutiqo.co/stays/grand-hotel-central-barcelona-barcelona
 Grand Hotel Central Barcelona,Barcelona,Spain,Salón Central,,,187,yes,,https://boutiqo.co/stays/grand-hotel-central-barcelona-barcelona
-Guitart Grand Passage,Barcelona,Spain,London Hall,,,53,,,https://boutiqo.co/stays/guitart-grand-passage-barcelona
+Guitart Grand Passage,Barcelona,Spain,London Hall,60,not stated,53,,,https://boutiqo.co/stays/guitart-grand-passage-barcelona
+HCC Regente,Barcelona,Spain,Rambla,17,u-shape,35,yes,,https://boutiqo.co/stays/hcc-regente-barcelona
+HCC Regente,Barcelona,Spain,Barcelona,28,classroom,65,yes,,https://boutiqo.co/stays/hcc-regente-barcelona
+HCC St. Moritz,Barcelona,Spain,St. Moritz,12,boardroom,27,yes,,https://boutiqo.co/stays/hcc-st-moritz-barcelona
+HCC St. Moritz,Barcelona,Spain,Montseny,65,classroom,72,,,https://boutiqo.co/stays/hcc-st-moritz-barcelona
+HCC St. Moritz,Barcelona,Spain,Pirineus,45,classroom,65,,,https://boutiqo.co/stays/hcc-st-moritz-barcelona
 Hotel Abbot,Barcelona,Spain,Dover,,,,,yes,https://boutiqo.co/stays/hotel-abbot-barcelona
 Hotel Abbot,Barcelona,Spain,Thames,,,,,yes,https://boutiqo.co/stays/hotel-abbot-barcelona
 Hotel América Barcelona,Barcelona,Spain,Atlántico,24,not stated,30,,,https://boutiqo.co/stays/hotel-america-barcelona-barcelona
@@ -86,7 +91,7 @@ Hotel Concordia Barcelona,Barcelona,Spain,Olivera Room,8,boardroom,,,yes,https:/
 Hotel Condes de Barcelona,Barcelona,Spain,Indigo,20,not stated,36,,,https://boutiqo.co/stays/hotel-condes-de-barcelona-barcelona
 Hotel Condes de Barcelona,Barcelona,Spain,Siena,30,not stated,53,yes,,https://boutiqo.co/stays/hotel-condes-de-barcelona-barcelona
 Hotel Condes de Barcelona,Barcelona,Spain,Ámbar,60,not stated,74,yes,,https://boutiqo.co/stays/hotel-condes-de-barcelona-barcelona
-Hotel El Palace Barcelona,Barcelona,Spain,Topacio Meeting Room,,,,yes,,https://boutiqo.co/stays/hotel-el-palace-barcelona-barcelona
+Hotel El Palace Barcelona,Barcelona,Spain,Topacio Meeting Room,25,not stated,,yes,,https://boutiqo.co/stays/hotel-el-palace-barcelona-barcelona
 Hotel El Palace Barcelona,Barcelona,Spain,Dalí Ballroom,,,,,,https://boutiqo.co/stays/hotel-el-palace-barcelona-barcelona
 Hotel Madanis,Barcelona,Spain,Madanis Room,,,,,yes,https://boutiqo.co/stays/hotel-madanis-barcelona
 Hotel Miramar Barcelona,Barcelona,Spain,Sala Montjuïc,,,160,,,https://boutiqo.co/stays/hotel-miramar-barcelona-barcelona
@@ -129,6 +134,7 @@ Dukes Bath,Bath,United Kingdom,,,,,,yes,https://boutiqo.co/stays/dukes-bath-bath
 Lansdown Grove,Bath,United Kingdom,Regency Room,70,cabaret,,yes,,https://boutiqo.co/stays/lansdown-grove-bath
 Lansdown Grove,Bath,United Kingdom,Drawing Room,20,boardroom,,,,https://boutiqo.co/stays/lansdown-grove-bath
 Lansdown Grove,Bath,United Kingdom,The Library,,,,,,https://boutiqo.co/stays/lansdown-grove-bath
+The Bath Priory Hotel and Spa,Bath,United Kingdom,,,,,yes,yes,https://boutiqo.co/stays/the-bath-priory-hotel-and-spa-bath
 The Gainsborough Bath Spa - Small Luxury Hotels of the World,Bath,United Kingdom,The Chapel,32,u-shape,92,yes,yes,https://boutiqo.co/stays/the-gainsborough-bath-spa-small-luxury-hotels-of-the-world-bath
 The Gainsborough Bath Spa - Small Luxury Hotels of the World,Bath,United Kingdom,The Somerset Room,20,u-shape,64,,,https://boutiqo.co/stays/the-gainsborough-bath-spa-small-luxury-hotels-of-the-world-bath
 The Queensberry Hotel,Bath,United Kingdom,Meeting room,,,,,yes,https://boutiqo.co/stays/the-queensberry-hotel-bath
@@ -192,11 +198,16 @@ Mitico Hotel & Natural Spa,Bologna,Italy,Green Meeting Hall,94,not stated,,,yes,
 Mitico Hotel & Natural Spa,Bologna,Italy,Green Meeting Hall 42,22,boardroom,,,yes,https://boutiqo.co/stays/mitico-hotel-natural-spa-bologna
 Mitico Hotel & Natural Spa,Bologna,Italy,Green Meeting Hall 45,24,boardroom,45,,,https://boutiqo.co/stays/mitico-hotel-natural-spa-bologna
 Mitico Hotel & Natural Spa,Bologna,Italy,Terrace Meeting Room,,,70,yes,,https://boutiqo.co/stays/mitico-hotel-natural-spa-bologna
-Ospitalità San Tommaso d'Aquino,Bologna,Italy,Sala principale,,,,,yes,https://boutiqo.co/stays/ospitalita-san-tommaso-d-aquino-bologna
+Ospitalità San Tommaso d'Aquino,Bologna,Italy,Sala S. Tommaso,60,not stated,,,yes,https://boutiqo.co/stays/ospitalita-san-tommaso-d-aquino-bologna
+Ospitalità San Tommaso d'Aquino,Bologna,Italy,,40,not stated,,,yes,https://boutiqo.co/stays/ospitalita-san-tommaso-d-aquino-bologna
+Ospitalità San Tommaso d'Aquino,Bologna,Italy,,25,not stated,,,yes,https://boutiqo.co/stays/ospitalita-san-tommaso-d-aquino-bologna
 Savhotel Aemilia Bologna,Bologna,Italy,Archiginnasio Room,70,chairs in rows,197,yes,yes,https://boutiqo.co/stays/savhotel-aemilia-bologna-bologna
 Savhotel Aemilia Bologna,Bologna,Italy,,50,chairs in rows,,yes,yes,https://boutiqo.co/stays/savhotel-aemilia-bologna-bologna
 Savhotel Aemilia Bologna,Bologna,Italy,,40,chairs in rows,,yes,yes,https://boutiqo.co/stays/savhotel-aemilia-bologna-bologna
-Zanhotel Europa,Bologna,Italy,,,,,,yes,https://boutiqo.co/stays/zanhotel-europa-bologna
+Zanhotel Europa,Bologna,Italy,Berlino Room,40,not stated,,,yes,https://boutiqo.co/stays/zanhotel-europa-bologna
+Zanhotel Europa,Bologna,Italy,Parigi Room,120,not stated,,,yes,https://boutiqo.co/stays/zanhotel-europa-bologna
+Zanhotel Europa,Bologna,Italy,Londra Room,160,not stated,,,yes,https://boutiqo.co/stays/zanhotel-europa-bologna
+Zanhotel Europa,Bologna,Italy,Roma Room,300,not stated,,,yes,https://boutiqo.co/stays/zanhotel-europa-bologna
 Zanhotel Tre Vecchi,Bologna,Italy,Full Room,30,not stated,,,,https://boutiqo.co/stays/zanhotel-tre-vecchi-bologna
 Zanhotel Tre Vecchi,Bologna,Italy,Ugo Room,18,not stated,,,,https://boutiqo.co/stays/zanhotel-tre-vecchi-bologna
 Hotel 56 - Bordeaux Centre Gare Saint Jean,Bordeaux,France,Meeting room,,,,,yes,https://boutiqo.co/stays/hotel-56-bordeaux-centre-gare-saint-jean-bordeaux
@@ -206,7 +217,11 @@ Hôtel La Zoologie,Bordeaux,France,Belem Room,35,not stated,,yes,,https://boutiq
 Hôtel La Zoologie,Bordeaux,France,Banksia Room,18,not stated,,yes,,https://boutiqo.co/stays/hotel-la-zoologie-bordeaux
 Hôtel La Zoologie,Bordeaux,France,Botanical Room,8,not stated,,yes,,https://boutiqo.co/stays/hotel-la-zoologie-bordeaux
 Hotel Saint Louis Beaulieu - Bordeaux,Bordeaux,France,,,,,,yes,https://boutiqo.co/stays/hotel-saint-louis-beaulieu-bordeaux-bordeaux
-Seeko'o Hotel Bordeaux,Bordeaux,France,Seekoo seminar spaces,,,100,yes,yes,https://boutiqo.co/stays/seeko-o-hotel-bordeaux-bordeaux
+Hôtel Vatel,Bordeaux,France,Barheïn,,,,,yes,https://boutiqo.co/stays/hotel-vatel-bordeaux
+Le Palais Gallien Hôtel & Spa,Bordeaux,France,Salon Turenne,16,u-shape,38,,,https://boutiqo.co/stays/le-palais-gallien-hotel-spa-bordeaux
+Le Palais Gallien Hôtel & Spa,Bordeaux,France,Salon Rouge,10,u-shape,25,,,https://boutiqo.co/stays/le-palais-gallien-hotel-spa-bordeaux
+Le Palais Gallien Hôtel & Spa,Bordeaux,France,Salon Vert,,,35,,,https://boutiqo.co/stays/le-palais-gallien-hotel-spa-bordeaux
+Seeko'o Hotel Bordeaux,Bordeaux,France,Seekoo seminar spaces,50,not stated,100,yes,yes,https://boutiqo.co/stays/seeko-o-hotel-bordeaux-bordeaux
 Villas Foch,Bordeaux,France,Glass roof room,20,not stated,,,yes,https://boutiqo.co/stays/villas-foch-bordeaux
 Boutiquehotel Le Foulage - adults only,Bruges,Belgium,,16,u-shape,,,yes,https://boutiqo.co/stays/boutiquehotel-le-foulage-adults-only-bruges
 De Tuilerieën - Small Luxury Hotels of the World,Bruges,Belgium,Jan Van Eyck meeting room,20,u-shape,,yes,yes,https://boutiqo.co/stays/de-tuilerieen-small-luxury-hotels-of-the-world-bruges
@@ -226,6 +241,7 @@ Velotel Brugge,Bruges,Belgium,Bol d'Or,60,not stated,60,,yes,https://boutiqo.co/
 First Euroflat Hotel,Brussels,Belgium,,80,not stated,,yes,yes,https://boutiqo.co/stays/first-euroflat-hotel-brussels
 Hotel Fleur de Ville,Brussels,Belgium,Le Premier Étage,20,not stated,,,,https://boutiqo.co/stays/hotel-fleur-de-ville-brussels
 Hotel Fleur de Ville,Brussels,Belgium,Salon Rouge,15,not stated,,,,https://boutiqo.co/stays/hotel-fleur-de-ville-brussels
+Hotel Le Châtelain,Brussels,Belgium,,300,not stated,,,,https://boutiqo.co/stays/hotel-le-chatelain-brussels
 Hotel Le Dixseptième,Brussels,Belgium,Salon 27,30,not stated,50,,yes,https://boutiqo.co/stays/hotel-le-dixseptieme-brussels
 Hotel Le Dixseptième,Brussels,Belgium,Poncelet,20,boardroom,20,,yes,https://boutiqo.co/stays/hotel-le-dixseptieme-brussels
 Hotel Le Dixseptième,Brussels,Belgium,Orangerie,30,boardroom,45,yes,,https://boutiqo.co/stays/hotel-le-dixseptieme-brussels
@@ -245,11 +261,17 @@ Aria Hotel Budapest by Library Hotel Collection,Budapest,Hungary,North Pavilion,
 Aria Hotel Budapest by Library Hotel Collection,Budapest,Hungary,Mirror Room,16,not stated,35,,,https://boutiqo.co/stays/aria-hotel-budapest-by-library-hotel-collection-budapest
 Aria Hotel Budapest by Library Hotel Collection,Budapest,Hungary,Library,14,not stated,35,,,https://boutiqo.co/stays/aria-hotel-budapest-by-library-hotel-collection-budapest
 Boutique Hotel Victoria Budapest,Budapest,Hungary,,30,not stated,,yes,,https://boutiqo.co/stays/boutique-hotel-victoria-budapest-budapest
-Carlton Hotel Buda Castle,Budapest,Hungary,Meeting room,,,,,,https://boutiqo.co/stays/carlton-hotel-buda-castle-budapest
+Carlton Hotel Buda Castle,Budapest,Hungary,Meeting room,20,not stated,,,,https://boutiqo.co/stays/carlton-hotel-buda-castle-budapest
 D50 Hotel,Budapest,Hungary,Pest,60,not stated,85,,,https://boutiqo.co/stays/d50-hotel-budapest
 D50 Hotel,Budapest,Hungary,Buda,60,not stated,85,,,https://boutiqo.co/stays/d50-hotel-budapest
 D50 Hotel,Budapest,Hungary,Esztergom,200,not stated,200,,,https://boutiqo.co/stays/d50-hotel-budapest
 Escala Hotel & Suites,Budapest,Hungary,,14,boardroom,,,yes,https://boutiqo.co/stays/escala-hotel-suites-budapest
+EST Grand Hotel Savoy,Budapest,Hungary,Biro,16,boardroom,34,yes,yes,https://boutiqo.co/stays/est-grand-hotel-savoy-budapest
+EST Grand Hotel Savoy,Budapest,Hungary,Pulitzer,38,classroom,78,yes,yes,https://boutiqo.co/stays/est-grand-hotel-savoy-budapest
+EST Grand Hotel Savoy,Budapest,Hungary,Business Lounge,10,boardroom,,yes,yes,https://boutiqo.co/stays/est-grand-hotel-savoy-budapest
+Hotel City Inn,Budapest,Hungary,Promenade,44,u-shape,122,,,https://boutiqo.co/stays/hotel-city-inn-budapest
+Hotel City Inn,Budapest,Hungary,City,28,u-shape,80,,,https://boutiqo.co/stays/hotel-city-inn-budapest
+Hotel City Inn,Budapest,Hungary,Corvin,22,u-shape,42,,,https://boutiqo.co/stays/hotel-city-inn-budapest
 Hotel Clark Budapest - Adults Only,Budapest,Hungary,Executive boardrooms,14,not stated,,yes,yes,https://boutiqo.co/stays/hotel-clark-budapest-adults-only-budapest
 Hotel Mediterran Budapest,Budapest,Hungary,Sunflower wintergarden,25,u-shape,64,yes,yes,https://boutiqo.co/stays/hotel-mediterran-budapest-budapest
 Hotel Moments Budapest by Continental Group,Budapest,Hungary,Conference room,80,chairs in rows,90,yes,yes,https://boutiqo.co/stays/hotel-moments-budapest-by-continental-group-budapest
@@ -257,8 +279,8 @@ Hotel Museum Budapest,Budapest,Hungary,Seminar room,30,not stated,,,,https://bou
 Hotel Museum Budapest,Budapest,Hungary,Executive boardroom,8,not stated,,,,https://boutiqo.co/stays/hotel-museum-budapest-budapest
 Hotel Oktogon Haggenmacher by Continental Group,Budapest,Hungary,,12,not stated,40,,yes,https://boutiqo.co/stays/hotel-oktogon-haggenmacher-by-continental-group-budapest
 Hotel Oktogon Haggenmacher by Continental Group,Budapest,Hungary,,30,not stated,58,yes,yes,https://boutiqo.co/stays/hotel-oktogon-haggenmacher-by-continental-group-budapest
-Hotel Vision Budapest by Continental Group,Budapest,Hungary,Meeting room,,,190,,yes,https://boutiqo.co/stays/hotel-vision-budapest-by-continental-group-budapest
-Kozmo Hotel Suites & Spa - Small Luxury Hotels of the World,Budapest,Hungary,,,,360,yes,yes,https://boutiqo.co/stays/kozmo-hotel-suites-spa-small-luxury-hotels-of-the-world-budapest
+Hotel Vision Budapest by Continental Group,Budapest,Hungary,Meeting room,150,not stated,190,yes,yes,https://boutiqo.co/stays/hotel-vision-budapest-by-continental-group-budapest
+Kozmo Hotel Suites & Spa - Small Luxury Hotels of the World,Budapest,Hungary,,210,chairs in rows,360,yes,yes,https://boutiqo.co/stays/kozmo-hotel-suites-spa-small-luxury-hotels-of-the-world-budapest
 Lion's Garden Hotel,Budapest,Hungary,Palma I,26,u-shape,60,yes,,https://boutiqo.co/stays/lion-s-garden-hotel-budapest
 Lion's Garden Hotel,Budapest,Hungary,Palma II,40,not stated,60,yes,,https://boutiqo.co/stays/lion-s-garden-hotel-budapest
 Mamaison Hotel Andrassy Budapest,Budapest,Hungary,Conference room,80,not stated,,yes,yes,https://boutiqo.co/stays/mamaison-hotel-andrassy-budapest-budapest
@@ -266,7 +288,8 @@ Mirage Medic Hotel,Budapest,Hungary,Multifunctional meeting room,40,not stated,5
 "Mystery Hotel Budapest, Preferred Hotels & Resorts",Budapest,Hungary,,140,not stated,200,,,https://boutiqo.co/stays/mystery-hotel-budapest-preferred-hotels-resorts-budapest
 Prestige Hotel Budapest,Budapest,Hungary,,40,not stated,,,yes,https://boutiqo.co/stays/prestige-hotel-budapest-budapest
 Stories Boutique Hotel,Budapest,Hungary,Event space,90,chairs in rows,110,,yes,https://boutiqo.co/stays/stories-boutique-hotel-budapest
-The Hotel Unforgettable - Hotel Tiliana by Homoky Hotels & Spa,Budapest,Hungary,,,,,yes,,https://boutiqo.co/stays/the-hotel-unforgettable-hotel-tiliana-by-homoky-hotels-spa-budapest
+The Hotel Unforgettable - Hotel Tiliana by Homoky Hotels & Spa,Budapest,Hungary,Hárs,40,not stated,,yes,,https://boutiqo.co/stays/the-hotel-unforgettable-hotel-tiliana-by-homoky-hotels-spa-budapest
+The Hotel Unforgettable - Hotel Tiliana by Homoky Hotels & Spa,Budapest,Hungary,Levendula,100,not stated,,yes,,https://boutiqo.co/stays/the-hotel-unforgettable-hotel-tiliana-by-homoky-hotels-spa-budapest
 CityClass Hotel Alter Markt,Cologne,Germany,,18,not stated,28,yes,,https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne
 Classic Hotel Harmonie,Cologne,Germany,Ursula,,,,yes,,https://boutiqo.co/stays/classic-hotel-harmonie-cologne
 Classic Hotel Harmonie,Cologne,Germany,,150,not stated,,,,https://boutiqo.co/stays/classic-hotel-harmonie-cologne
@@ -282,10 +305,20 @@ Hotel Imperial,Cologne,Germany,Raum Köln,25,boardroom,54,yes,,https://boutiqo.c
 Hotel Monte Christo,Cologne,Germany,Lounge,,,,,,https://boutiqo.co/stays/hotel-monte-christo-cologne
 Hotel Stadtpalais,Cologne,Germany,,70,not stated,,,yes,https://boutiqo.co/stays/hotel-stadtpalais-cologne
 Legend Hotel,Cologne,Germany,Boardroom,12,boardroom,,,yes,https://boutiqo.co/stays/legend-hotel-cologne
+Maternushaus,Cologne,Germany,Adelheid,88,not stated,73,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Gereon,62,not stated,60,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Quirinus,61,not stated,71,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Laurentius,61,not stated,55,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Suitbertus,33,not stated,42,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Heribert,33,not stated,38,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Lambertus,23,not stated,40,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Bruno,23,not stated,40,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Ursula,24,not stated,31,yes,,https://boutiqo.co/stays/maternushaus-cologne
+Maternushaus,Cologne,Germany,Engelbert,8,not stated,20,yes,,https://boutiqo.co/stays/maternushaus-cologne
+PhiLeRo Hotel Köln,Cologne,Germany,,90,not stated,,yes,yes,https://boutiqo.co/stays/philero-hotel-koln-cologne
 PhiLeRo Hotel Köln,Cologne,Germany,Meeting room Bauer,,,47,yes,yes,https://boutiqo.co/stays/philero-hotel-koln-cologne
 PhiLeRo Hotel Köln,Cologne,Germany,Meeting Room Jungfrau,,,47,yes,yes,https://boutiqo.co/stays/philero-hotel-koln-cologne
 PhiLeRo Hotel Köln,Cologne,Germany,Meeting room Prince,,,47,yes,yes,https://boutiqo.co/stays/philero-hotel-koln-cologne
-PhiLeRo Hotel Köln,Cologne,Germany,Conference room Dreigestirn,,,141,yes,yes,https://boutiqo.co/stays/philero-hotel-koln-cologne
 Stadthotel am Römerturm,Cologne,Germany,Schlick Room,,,40,yes,yes,https://boutiqo.co/stays/stadthotel-am-romerturm-cologne
 Stadthotel am Römerturm,Cologne,Germany,Babilon Hall,,,115,,yes,https://boutiqo.co/stays/stadthotel-am-romerturm-cologne
 Stadthotel am Römerturm,Cologne,Germany,Room Kerpen,,,73,yes,,https://boutiqo.co/stays/stadthotel-am-romerturm-cologne
@@ -293,12 +326,13 @@ The Midtown Hotel,Cologne,Germany,Headquarter,8,boardroom,13,yes,yes,https://bou
 The Midtown Hotel,Cologne,Germany,Oval Office,,,32,yes,,https://boutiqo.co/stays/the-midtown-hotel-cologne
 The Midtown Hotel,Cologne,Germany,Downtown,,,83,yes,,https://boutiqo.co/stays/the-midtown-hotel-cologne
 The Midtown Hotel,Cologne,Germany,Jungle Suite,,,57,,,https://boutiqo.co/stays/the-midtown-hotel-cologne
-Townhouse by THE QVEST,Cologne,Germany,Salon Suite,,,,yes,,https://boutiqo.co/stays/townhouse-by-the-qvest-cologne
-Townhouse by THE QVEST,Cologne,Germany,Gallery,,,,,,https://boutiqo.co/stays/townhouse-by-the-qvest-cologne
+THE QVEST hideaway,Cologne,Germany,Salon Suite,12,u-shape,120,yes,yes,https://boutiqo.co/stays/the-qvest-hideaway-cologne
+THE QVEST hideaway,Cologne,Germany,KC Gallery,20,u-shape,,,,https://boutiqo.co/stays/the-qvest-hideaway-cologne
+Townhouse by THE QVEST,Cologne,Germany,Business Lounge,16,not stated,,,yes,https://boutiqo.co/stays/townhouse-by-the-qvest-cologne
 66 Guldsmeden,Copenhagen,Denmark,Firefly,,,,,yes,https://boutiqo.co/stays/66-guldsmeden-copenhagen
 Ascot Hotel,Copenhagen,Denmark,Meeting room,10,not stated,,,yes,https://boutiqo.co/stays/ascot-hotel-copenhagen
-Babette Guldsmeden,Copenhagen,Denmark,Babette Big,,,,,yes,https://boutiqo.co/stays/babette-guldsmeden-copenhagen
-Babette Guldsmeden,Copenhagen,Denmark,Babette Small,,,,,yes,https://boutiqo.co/stays/babette-guldsmeden-copenhagen
+Babette Guldsmeden,Copenhagen,Denmark,Babette Big,24,not stated,,,yes,https://boutiqo.co/stays/babette-guldsmeden-copenhagen
+Babette Guldsmeden,Copenhagen,Denmark,Babette Small,12,not stated,,,yes,https://boutiqo.co/stays/babette-guldsmeden-copenhagen
 Boutique Hotel Danmark,Copenhagen,Denmark,Black Box,10,not stated,,,,https://boutiqo.co/stays/boutique-hotel-danmark-copenhagen
 Boutique Hotel SP34,Copenhagen,Denmark,Group room,10,not stated,,,,https://boutiqo.co/stays/boutique-hotel-sp34-copenhagen
 Boutique Hotel SP34,Copenhagen,Denmark,Chambre,8,boardroom,,,,https://boutiqo.co/stays/boutique-hotel-sp34-copenhagen
@@ -323,14 +357,19 @@ Cassidys Hotel,Dublin,Ireland,Yates Boardroom Suite,14,not stated,,,yes,https://
 Cassidys Hotel,Dublin,Ireland,Cavendish Suite,45,not stated,,,yes,https://boutiqo.co/stays/cassidys-hotel-dublin
 Dublin Skylon Hotel,Dublin,Ireland,Foy Conference Room,,,,yes,yes,https://boutiqo.co/stays/dublin-skylon-hotel-dublin
 Dublin Skylon Hotel,Dublin,Ireland,,50,not stated,,,,https://boutiqo.co/stays/dublin-skylon-hotel-dublin
+Dylan,Dublin,Ireland,The Library,,,,yes,,https://boutiqo.co/stays/dylan-dublin
 Grand Canal Hotel,Dublin,Ireland,,120,chairs in rows,,,yes,https://boutiqo.co/stays/grand-canal-hotel-dublin
 The Alex,Dublin,Ireland,The Orient,,,,,yes,https://boutiqo.co/stays/the-alex-dublin
 The Alex,Dublin,Ireland,The Odyssey,,,,yes,yes,https://boutiqo.co/stays/the-alex-dublin
 The Alex,Dublin,Ireland,The Rovos,,,52,,yes,https://boutiqo.co/stays/the-alex-dublin
+The Dean Dublin Centre,Dublin,Ireland,The Marshall Room,100,chairs in rows,,,,https://boutiqo.co/stays/the-dean-dublin-centre-dublin
+The Dean Dublin Centre,Dublin,Ireland,Penthouse,,,,,yes,https://boutiqo.co/stays/the-dean-dublin-centre-dublin
 The Devlin Dublin,Dublin,Ireland,,150,not stated,,,,https://boutiqo.co/stays/the-devlin-dublin-dublin
 The Fitzwilliam Hotel,Dublin,Ireland,The Fitzwilliam Room,74,not stated,83,,yes,https://boutiqo.co/stays/the-fitzwilliam-hotel-dublin
+The Grafton Hotel,Dublin,Ireland,Bartley's Lounge,,,,,yes,https://boutiqo.co/stays/the-grafton-hotel-dublin
 The Green,Dublin,Ireland,Our Atrium,20,not stated,,yes,,https://boutiqo.co/stays/the-green-dublin
 The Leinster,Dublin,Ireland,The O’Dwyer Suite,160,not stated,1200,yes,yes,https://boutiqo.co/stays/the-leinster-dublin
+The Mayson Dublin,Dublin,Ireland,The Timberyard,20,u-shape,,yes,,https://boutiqo.co/stays/the-mayson-dublin-dublin
 The Merrion Hotel,Dublin,Ireland,The Dangan Room,12,not stated,,yes,yes,https://boutiqo.co/stays/the-merrion-hotel-dublin
 Berkeley Hotel,Dubrovnik,Croatia,,12,boardroom,,,yes,https://boutiqo.co/stays/berkeley-hotel-dubrovnik
 Hotel Adria,Dubrovnik,Croatia,Sala za sastanke,30,u-shape,,,,https://boutiqo.co/stays/hotel-adria-dubrovnik
@@ -341,6 +380,8 @@ Villa Dubrovnik,Dubrovnik,Croatia,Conference room,80,not stated,,yes,,https://bo
 Angel's Share Hotel,Edinburgh,United Kingdom,Devils Cut,,,,,yes,https://boutiqo.co/stays/angel-s-share-hotel-edinburgh
 Black Ivy Hotel,Edinburgh,United Kingdom,Clubroom,,,,,,https://boutiqo.co/stays/black-ivy-hotel-edinburgh
 Fingal - A Luxury Floating Hotel,Edinburgh,United Kingdom,The Bridge,12,not stated,,,,https://boutiqo.co/stays/fingal-a-luxury-floating-hotel-edinburgh
+Gleneagles Townhouse,Edinburgh,United Kingdom,The Counting Rooms,8,not stated,,,,https://boutiqo.co/stays/gleneagles-townhouse-edinburgh
+Gleneagles Townhouse,Edinburgh,United Kingdom,The Courtyard,,,,,,https://boutiqo.co/stays/gleneagles-townhouse-edinburgh
 Murrayfield Hotel,Edinburgh,United Kingdom,The Doocot,35,not stated,,yes,yes,https://boutiqo.co/stays/murrayfield-hotel-edinburgh
 Prestonfield House,Edinburgh,United Kingdom,Stuart Room,14,not stated,,,yes,https://boutiqo.co/stays/prestonfield-house-edinburgh
 Prestonfield House,Edinburgh,United Kingdom,Italian Room,24,not stated,,,yes,https://boutiqo.co/stays/prestonfield-house-edinburgh
@@ -365,8 +406,8 @@ Grand Hotel Cavour,Florence,Italy,Raffaello Room,,,,,yes,https://boutiqo.co/stay
 Grand Hotel Minerva,Florence,Italy,Emilio Greco meeting rooms,20,not stated,20,,yes,https://boutiqo.co/stays/grand-hotel-minerva-florence
 Grand Hotel Minerva,Florence,Italy,Carlo Scarpa Meeting Room,,,,yes,yes,https://boutiqo.co/stays/grand-hotel-minerva-florence
 Hotel Albani Firenze,Florence,Italy,Michelangelo,,,,,,https://boutiqo.co/stays/hotel-albani-firenze-florence
-Hotel Albani Firenze,Florence,Italy,Giotto,,,,,,https://boutiqo.co/stays/hotel-albani-firenze-florence
-Hotel Albani Firenze,Florence,Italy,Cellini,,,,,,https://boutiqo.co/stays/hotel-albani-firenze-florence
+Hotel Albani Firenze,Florence,Italy,Giotto,50,u-shape,190,,,https://boutiqo.co/stays/hotel-albani-firenze-florence
+Hotel Albani Firenze,Florence,Italy,Cellini,20,u-shape,40,,,https://boutiqo.co/stays/hotel-albani-firenze-florence
 Hotel Balestri - WTB Hotels,Florence,Italy,,26,not stated,,yes,yes,https://boutiqo.co/stays/hotel-balestri-wtb-hotels-florence
 Hotel Bernini Palace,Florence,Italy,Sala Corsini,40,not stated,,yes,,https://boutiqo.co/stays/hotel-bernini-palace-florence
 Hotel Croce Di Malta,Florence,Italy,Sala Romana,18,not stated,,,yes,https://boutiqo.co/stays/hotel-croce-di-malta-florence
@@ -380,6 +421,7 @@ Mh Florence Hotel & Spa,Florence,Italy,SPACE Meeting room,75,chairs in rows,90,y
 Palazzo Castri 1874 Spa & Garden,Florence,Italy,Sala Castri,20,not stated,,yes,yes,https://boutiqo.co/stays/palazzo-castri-1874-spa-garden-florence
 Palazzo Castri 1874 Spa & Garden,Florence,Italy,Sala Florentia,50,not stated,,yes,yes,https://boutiqo.co/stays/palazzo-castri-1874-spa-garden-florence
 Park Palace Hotel,Florence,Italy,,90,not stated,,,,https://boutiqo.co/stays/park-palace-hotel-florence
+"Relais Hotel Centrale ""Dimora Storica""",Florence,Italy,,,,,yes,yes,https://boutiqo.co/stays/relais-hotel-centrale-dimora-storica-florence
 Rivoli Boutique Hotel,Florence,Italy,,80,chairs in rows,,yes,,https://boutiqo.co/stays/rivoli-boutique-hotel-florence
 Villa Olmi Firenze,Florence,Italy,Salone delle Feste,60,u-shape,,,,https://boutiqo.co/stays/villa-olmi-firenze-florence
 Villa Olmi Firenze,Florence,Italy,Sala delle Volte,25,u-shape,,,,https://boutiqo.co/stays/villa-olmi-firenze-florence
@@ -388,6 +430,9 @@ Villa Tolomei Hotel & Resort,Florence,Italy,Panoramic gazebo,60,not stated,,,,ht
 Villa Tolomei Hotel & Resort,Florence,Italy,Sala degli Affreschi,,,,yes,,https://boutiqo.co/stays/villa-tolomei-hotel-resort-florence
 Beau Rivage Geneva,Geneva,Switzerland,Heritage,,,45,,,https://boutiqo.co/stays/beau-rivage-geneva-geneva
 Eastwest Hôtel by Malone,Geneva,Switzerland,The Library,8,not stated,,,,https://boutiqo.co/stays/eastwest-hotel-by-malone-geneva
+Hotel d'Angleterre,Geneva,Switzerland,Parquet,25,u-shape,,,,https://boutiqo.co/stays/hotel-d-angleterre-geneva
+Hotel d'Angleterre,Geneva,Switzerland,Louise,14,boardroom,,,,https://boutiqo.co/stays/hotel-d-angleterre-geneva
+Hotel d'Angleterre,Geneva,Switzerland,Parquet Louise,27,boardroom,,,,https://boutiqo.co/stays/hotel-d-angleterre-geneva
 Hotel D Geneva,Geneva,Switzerland,Meeting room,10,not stated,20,yes,yes,https://boutiqo.co/stays/hotel-d-geneva-geneva
 Hôtel de la Cigogne,Geneva,Switzerland,Salon de la Cigogne,40,chairs in rows,38,,,https://boutiqo.co/stays/hotel-de-la-cigogne-geneva
 Hôtel Longemalle,Geneva,Switzerland,Salon Bleu,25,not stated,,,,https://boutiqo.co/stays/hotel-longemalle-geneva
@@ -400,6 +445,9 @@ Alhambra Palace Hotel,Granada,Spain,Sierra Nevada Room,,,,yes,,https://boutiqo.c
 DWO Urban Granada,Granada,Spain,Sala Hipnos,,,,,,https://boutiqo.co/stays/dwo-urban-granada-granada
 DWO Urban Granada,Granada,Spain,Sala Morfeo,,,,,,https://boutiqo.co/stays/dwo-urban-granada-granada
 DWO Urban Granada,Granada,Spain,Sala Business,,,,,,https://boutiqo.co/stays/dwo-urban-granada-granada
+"Hospes Palacio de los Patos, a Member of Design Hotels",Granada,Spain,Library,30,classroom,40,yes,,https://boutiqo.co/stays/hospes-palacio-de-los-patos-a-member-of-design-hotels-granada
+"Hospes Palacio de los Patos, a Member of Design Hotels",Granada,Spain,Fusion,36,classroom,50,yes,,https://boutiqo.co/stays/hospes-palacio-de-los-patos-a-member-of-design-hotels-granada
+Hotel Boutique Cortijo Landete - SOLO ADULTOS,Granada,Spain,,250,not stated,,,,https://boutiqo.co/stays/hotel-boutique-cortijo-landete-solo-adultos-granada
 La Casa de la Trinidad,Granada,Spain,La Romanilla,20,not stated,,,,https://boutiqo.co/stays/la-casa-de-la-trinidad-granada
 Boston Hotel HH,Hamburg,Germany,Business Room,10,not stated,34,yes,yes,https://boutiqo.co/stays/boston-hotel-hh-hamburg
 Boston Hotel HH,Hamburg,Germany,,20,not stated,54,yes,yes,https://boutiqo.co/stays/boston-hotel-hh-hamburg
@@ -431,6 +479,8 @@ Hotel Haven,Helsinki,Finland,,30,not stated,,,,https://boutiqo.co/stays/hotel-ha
 Hotel Haven,Helsinki,Finland,,62,chairs in rows,,,,https://boutiqo.co/stays/hotel-haven-helsinki
 Hotel Lilla Roberts,Helsinki,Finland,Emmy,26,not stated,,yes,yes,https://boutiqo.co/stays/hotel-lilla-roberts-helsinki
 Hotel Lilla Roberts,Helsinki,Finland,Selim,50,classroom,,,yes,https://boutiqo.co/stays/hotel-lilla-roberts-helsinki
+The Folks Hotel Konepaja,Helsinki,Finland,Hiomo,16,not stated,24,,yes,https://boutiqo.co/stays/the-folks-hotel-konepaja-helsinki
+The Folks Hotel Konepaja,Helsinki,Finland,Verstas,10,not stated,26,,yes,https://boutiqo.co/stays/the-folks-hotel-konepaja-helsinki
 Hotel Royal Plaza,Ibiza,Spain,Formentera Room,50,not stated,,yes,yes,https://boutiqo.co/stays/hotel-royal-plaza-ibiza
 Hotel Royal Plaza,Ibiza,Spain,Ibiza Room,,,,,yes,https://boutiqo.co/stays/hotel-royal-plaza-ibiza
 One Ibiza Suites,Ibiza,Spain,Meeting Area,,,,,,https://boutiqo.co/stays/one-ibiza-suites-ibiza
@@ -444,11 +494,12 @@ Art Suites Luxury Hotel,Krakow,Poland,,60,not stated,60,yes,yes,https://boutiqo.
 Ascot Premium Hotel,Krakow,Poland,Sala konferencyjna,,,,,yes,https://boutiqo.co/stays/ascot-premium-hotel-krakow
 FOREST HOTEL,Krakow,Poland,Aula,180,not stated,,,yes,https://boutiqo.co/stays/forest-hotel-krakow
 Grand Ascot Hotel,Krakow,Poland,Copernicus,50,u-shape,120,,yes,https://boutiqo.co/stays/grand-ascot-hotel-krakow
+Grand Hotel,Krakow,Poland,Mirror Room,160,not stated,,yes,,https://boutiqo.co/stays/grand-hotel-krakow
 Grand Hotel,Krakow,Poland,Club Room,,,,yes,yes,https://boutiqo.co/stays/grand-hotel-krakow
 Grand Hotel,Krakow,Poland,Bouquet Room,,,,,yes,https://boutiqo.co/stays/grand-hotel-krakow
 Grand Hotel,Krakow,Poland,Banquet Hall,,,,,,https://boutiqo.co/stays/grand-hotel-krakow
-Hotel Apis,Krakow,Poland,Manor,,,,yes,yes,https://boutiqo.co/stays/hotel-apis-krakow
-Hotel Apis,Krakow,Poland,Apis,,,,yes,yes,https://boutiqo.co/stays/hotel-apis-krakow
+Hotel Apis,Krakow,Poland,Manor,68,classroom,,yes,yes,https://boutiqo.co/stays/hotel-apis-krakow
+Hotel Apis,Krakow,Poland,Apis,20,classroom,,yes,yes,https://boutiqo.co/stays/hotel-apis-krakow
 Hotel Apis,Krakow,Poland,Sala Klubowa,,,,yes,yes,https://boutiqo.co/stays/hotel-apis-krakow
 Hotel Bogoria,Krakow,Poland,,40,not stated,,,,https://boutiqo.co/stays/hotel-bogoria-krakow
 Hotel Centrum Business,Krakow,Poland,Sala konferencyjna A,80,not stated,,,yes,https://boutiqo.co/stays/hotel-centrum-business-krakow
@@ -477,7 +528,7 @@ Hotel Wawel Queen,Krakow,Poland,Club Room,10,not stated,23,,yes,https://boutiqo.
 Hotel Wawel Queen,Krakow,Poland,Restaurant Room,20,not stated,25,,yes,https://boutiqo.co/stays/hotel-wawel-queen-krakow
 Hotel Wawel Queen,Krakow,Poland,Patio,30,not stated,26,,yes,https://boutiqo.co/stays/hotel-wawel-queen-krakow
 Hotel Wawel Queen,Krakow,Poland,Chamber Room,6,not stated,9,,yes,https://boutiqo.co/stays/hotel-wawel-queen-krakow
-INX Design Hotel,Krakow,Poland,,,,200,yes,yes,https://boutiqo.co/stays/inx-design-hotel-krakow
+INX Design Hotel,Krakow,Poland,,30,not stated,200,yes,yes,https://boutiqo.co/stays/inx-design-hotel-krakow
 Metropolitan Boutique Hotel,Krakow,Poland,Cosmopolitan,10,boardroom,35,,yes,https://boutiqo.co/stays/metropolitan-boutique-hotel-krakow
 Metropolitan Boutique Hotel,Krakow,Poland,Metropolitan,60,chairs in rows,70,,yes,https://boutiqo.co/stays/metropolitan-boutique-hotel-krakow
 MR67 Mayera Rapaporta,Krakow,Poland,,20,not stated,,,yes,https://boutiqo.co/stays/mr67-mayera-rapaporta-krakow
@@ -485,7 +536,8 @@ Niebieski Art Hotel & Spa,Krakow,Poland,Moon-River,,,,,yes,https://boutiqo.co/st
 Niebieski Art Hotel & Spa,Krakow,Poland,Sun,16,not stated,25,yes,,https://boutiqo.co/stays/niebieski-art-hotel-spa-krakow
 PURO Kraków Stare Miasto,Krakow,Poland,Proxy,36,not stated,,yes,yes,https://boutiqo.co/stays/puro-krakow-stare-miasto-krakow
 PURO Kraków Stare Miasto,Krakow,Poland,Corner Deluxe,10,not stated,,,,https://boutiqo.co/stays/puro-krakow-stare-miasto-krakow
-Queen Boutique Hotel,Krakow,Poland,,,,110,yes,,https://boutiqo.co/stays/queen-boutique-hotel-krakow
+Queen Boutique Hotel,Krakow,Poland,Elizabeth,50,not stated,110,yes,,https://boutiqo.co/stays/queen-boutique-hotel-krakow
+Queen Boutique Hotel,Krakow,Poland,Victoria,20,not stated,47,,,https://boutiqo.co/stays/queen-boutique-hotel-krakow
 Sky Hotel Kraków,Krakow,Poland,,40,not stated,65,,yes,https://boutiqo.co/stays/sky-hotel-krakow-krakow
 The Bonerowski Palace Boutique Hotel,Krakow,Poland,Royal Hall,70,not stated,74,,,https://boutiqo.co/stays/the-bonerowski-palace-boutique-hotel-krakow
 The Bonerowski Palace Boutique Hotel,Krakow,Poland,Ducal Hall,30,not stated,34,,,https://boutiqo.co/stays/the-bonerowski-palace-boutique-hotel-krakow
@@ -497,8 +549,12 @@ Hotel Barchetta Excelsior,Lake Como,Italy,Sala Cavour,15,not stated,27,,,https:/
 Hotel Miralago,Lake Como,Italy,,8,not stated,,,,https://boutiqo.co/stays/hotel-miralago-lake-como
 "Hotel Royal Victoria, by R Collection Hotels",Lake Como,Italy,Sala Camino,40,not stated,,,yes,https://boutiqo.co/stays/hotel-royal-victoria-by-r-collection-hotels-lake-como
 "Hotel Royal Victoria, by R Collection Hotels",Lake Como,Italy,Sala Victoria,90,not stated,,,yes,https://boutiqo.co/stays/hotel-royal-victoria-by-r-collection-hotels-lake-como
-Palace Hotel Lake Como,Lake Como,Italy,Manzoni Room,,,,yes,yes,https://boutiqo.co/stays/palace-hotel-lake-como-lake-como
+Palace Hotel Lake Como,Lake Como,Italy,Manzoni Room,150,not stated,,yes,yes,https://boutiqo.co/stays/palace-hotel-lake-como-lake-como
 138 Liberdade Hotel,Lisbon,Portugal,,,,135,,yes,https://boutiqo.co/stays/138-liberdade-hotel-lisbon
+"Altis Avenida Hotel, a member of Preferred Hotels & Resorts",Lisbon,Portugal,Restauradores,,,50,yes,,https://boutiqo.co/stays/altis-avenida-hotel-a-member-of-preferred-hotels-resorts-lisbon
+"Altis Belem Hotel & Spa, a Member of Design Hotels",Lisbon,Portugal,Bom Sucesso 1,,,60,yes,,https://boutiqo.co/stays/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon
+"Altis Belem Hotel & Spa, a Member of Design Hotels",Lisbon,Portugal,Bom Sucesso 2,,,61,yes,,https://boutiqo.co/stays/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon
+"Altis Belem Hotel & Spa, a Member of Design Hotels",Lisbon,Portugal,Bom Sucesso 3,,,70,yes,,https://boutiqo.co/stays/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon
 Bairro Alto Hotel,Lisbon,Portugal,Loreto Room,14,boardroom,,yes,yes,https://boutiqo.co/stays/bairro-alto-hotel-lisbon
 Bairro Alto Hotel,Lisbon,Portugal,SÉCULO,,,45,yes,,https://boutiqo.co/stays/bairro-alto-hotel-lisbon
 Bairro Alto Hotel,Lisbon,Portugal,BARÃO,,,46,yes,,https://boutiqo.co/stays/bairro-alto-hotel-lisbon
@@ -510,20 +566,25 @@ Hotel do Chiado,Lisbon,Portugal,Executive Meeting Room,8,boardroom,22,yes,,https
 Hotel do Chiado,Lisbon,Portugal,Mezzanine Castelo Room,40,chairs in rows,122,yes,,https://boutiqo.co/stays/hotel-do-chiado-lisbon
 Hotel Jeronimos 8,Lisbon,Portugal,Chocolate,40,classroom,32,,,https://boutiqo.co/stays/hotel-jeronimos-8-lisbon
 Hotel Jeronimos 8,Lisbon,Portugal,Chocolate 2,26,classroom,28,,,https://boutiqo.co/stays/hotel-jeronimos-8-lisbon
-Hotel Marques De Pombal,Lisbon,Portugal,,,,,,yes,https://boutiqo.co/stays/hotel-marques-de-pombal-lisbon
+Hotel Marques De Pombal,Lisbon,Portugal,Marquês,30,classroom,50,,yes,https://boutiqo.co/stays/hotel-marques-de-pombal-lisbon
+Hotel Marques De Pombal,Lisbon,Portugal,Pombal,25,classroom,48,,yes,https://boutiqo.co/stays/hotel-marques-de-pombal-lisbon
+Hotel Marques De Pombal,Lisbon,Portugal,Marquês de Pombal,60,classroom,100,,yes,https://boutiqo.co/stays/hotel-marques-de-pombal-lisbon
 Independente Bica,Lisbon,Portugal,Penthouse Mateus,,,,,,https://boutiqo.co/stays/independente-bica-lisbon
-Inspira Liberdade Boutique Hotel,Lisbon,Portugal,Auditorium Castelo,,,,,yes,https://boutiqo.co/stays/inspira-liberdade-boutique-hotel-lisbon
+Inspira Liberdade Boutique Hotel,Lisbon,Portugal,Auditorium Castelo,100,not stated,,,yes,https://boutiqo.co/stays/inspira-liberdade-boutique-hotel-lisbon
 Internacional Design Hotel,Lisbon,Portugal,,,,,yes,,https://boutiqo.co/stays/internacional-design-hotel-lisbon
 Lisboa Pessoa Hotel,Lisbon,Portugal,Bernardo Soares,45,chairs in rows,,yes,yes,https://boutiqo.co/stays/lisboa-pessoa-hotel-lisbon
 Lisboa Pessoa Hotel,Lisbon,Portugal,Álvaro de Campos,30,chairs in rows,,,yes,https://boutiqo.co/stays/lisboa-pessoa-hotel-lisbon
 Lisboa Pessoa Hotel,Lisbon,Portugal,Ricardo Reis,8,not stated,,,yes,https://boutiqo.co/stays/lisboa-pessoa-hotel-lisbon
 LUSTER Hotel,Lisbon,Portugal,,20,not stated,,,,https://boutiqo.co/stays/luster-hotel-lisbon
 Olissippo Lapa Palace – The Leading Hotels of the World,Lisbon,Portugal,Alfama Auditorium,86,classroom,,,yes,https://boutiqo.co/stays/olissippo-lapa-palace-the-leading-hotels-of-the-world-lisbon
+Olissippo Saldanha,Lisbon,Portugal,,50,not stated,40,,,https://boutiqo.co/stays/olissippo-saldanha-lisbon
 Santiago de Alfama - Boutique Hotel,Lisbon,Portugal,Suite 16,40,chairs in rows,,,,https://boutiqo.co/stays/santiago-de-alfama-boutique-hotel-lisbon
+Sublime Lisboa,Lisbon,Portugal,,10,not stated,,,,https://boutiqo.co/stays/sublime-lisboa-lisbon
 The Lumiares,Lisbon,Portugal,Mezzanine or Penthouse,,,,,,https://boutiqo.co/stays/the-lumiares-lisbon
 The Vintage Hotel & Spa Lisbon,Lisbon,Portugal,Príncipe Real I,35,not stated,,,,https://boutiqo.co/stays/the-vintage-hotel-spa-lisbon-lisbon
 The Vintage Hotel & Spa Lisbon,Lisbon,Portugal,Príncipe Real II,30,not stated,,,,https://boutiqo.co/stays/the-vintage-hotel-spa-lisbon-lisbon
 Torel Palace Lisbon,Lisbon,Portugal,Velvet Lounge,20,boardroom,,,yes,https://boutiqo.co/stays/torel-palace-lisbon-lisbon
+Verride Palacio Santa Catarina,Lisbon,Portugal,Adamastor Room,20,u-shape,65,,,https://boutiqo.co/stays/verride-palacio-santa-catarina-lisbon
 Verride Palacio Santa Catarina,Lisbon,Portugal,Room Club 55,,,,yes,yes,https://boutiqo.co/stays/verride-palacio-santa-catarina-lisbon
 York House Lisboa Hotel,Lisbon,Portugal,,60,not stated,,yes,,https://boutiqo.co/stays/york-house-lisboa-hotel-lisbon
 Hotel Cubo,Ljubljana,Slovenia,Insula Conference Room,17,not stated,,,,https://boutiqo.co/stays/hotel-cubo-ljubljana
@@ -540,14 +601,16 @@ Urban Ring Hotel,Ljubljana,Slovenia,Sala Multiroom,30,not stated,90,,,https://bo
 Urban Ring Hotel,Ljubljana,Slovenia,Sala Urban,70,not stated,140,,,https://boutiqo.co/stays/urban-ring-hotel-ljubljana
 Vander Urbani Resort - a Member of Design Hotels,Ljubljana,Slovenia,Business meeting rooftop hall,,,,,,https://boutiqo.co/stays/vander-urbani-resort-a-member-of-design-hotels-ljubljana
 Batty Langley's,London,United Kingdom,The Library,,,,yes,,https://boutiqo.co/stays/batty-langley-s-london
+Charlotte Street Hotel,London,United Kingdom,Screening room,70,not stated,,,yes,https://boutiqo.co/stays/charlotte-street-hotel-london
 Courthouse Hotel London,London,United Kingdom,,150,not stated,,,,https://boutiqo.co/stays/courthouse-hotel-london-london
-Egerton House,London,United Kingdom,Dining Room,,,,yes,,https://boutiqo.co/stays/egerton-house-london
+"Covent Garden Hotel, Firmdale Hotels",London,United Kingdom,Screening room,,,,,yes,https://boutiqo.co/stays/covent-garden-hotel-firmdale-hotels-london
+Egerton House,London,United Kingdom,,16,not stated,,,,https://boutiqo.co/stays/egerton-house-london
 Georgian House Hotel,London,United Kingdom,The Cubitt Room,12,not stated,,yes,yes,https://boutiqo.co/stays/georgian-house-hotel-london
 Grange Beauchamp Hotel,London,United Kingdom,Beauchamp Place,55,not stated,,yes,yes,https://boutiqo.co/stays/grange-beauchamp-hotel-london
 L'oscar London,London,United Kingdom,The Committee Room,26,boardroom,76,yes,yes,https://boutiqo.co/stays/l-oscar-london-london
 L'oscar London,London,United Kingdom,The Library,24,u-shape,96,yes,yes,https://boutiqo.co/stays/l-oscar-london-london
 Limehouse Library Hotel,London,United Kingdom,,,,,,yes,https://boutiqo.co/stays/limehouse-library-hotel-london
-London Bridge Hotel,London,United Kingdom,,,,,,yes,https://boutiqo.co/stays/london-bridge-hotel-london
+London Bridge Hotel,London,United Kingdom,,60,not stated,,,yes,https://boutiqo.co/stays/london-bridge-hotel-london
 Milestone Hotel Kensington,London,United Kingdom,Park Lounge,,,51,yes,,https://boutiqo.co/stays/milestone-hotel-kensington-london
 Milestone Hotel Kensington,London,United Kingdom,The Oratory,,,,,,https://boutiqo.co/stays/milestone-hotel-kensington-london
 Milestone Hotel Kensington,London,United Kingdom,The Hideaway,,,,,,https://boutiqo.co/stays/milestone-hotel-kensington-london
@@ -558,6 +621,13 @@ Sydney House Chelsea,London,United Kingdom,,16,not stated,,,,https://boutiqo.co/
 The Beaumont Mayfair,London,United Kingdom,Sargent Room,20,boardroom,69,yes,yes,https://boutiqo.co/stays/the-beaumont-mayfair-london
 The Beaumont Mayfair,London,United Kingdom,Munnings Room,24,boardroom,72,,,https://boutiqo.co/stays/the-beaumont-mayfair-london
 The Beaumont Mayfair,London,United Kingdom,Lotos Room,18,boardroom,,,,https://boutiqo.co/stays/the-beaumont-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Royal Suite,66,classroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Charles Suite,36,classroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Queen Suite,18,classroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Boardroom,9,boardroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Conservatory,36,u-shape,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Library,18,classroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
+The Chesterfield Mayfair,London,United Kingdom,The Salon,6,boardroom,,,,https://boutiqo.co/stays/the-chesterfield-mayfair-london
 The Goring,London,United Kingdom,The Boardroom,8,boardroom,19,,,https://boutiqo.co/stays/the-goring-london
 The Goring,London,United Kingdom,The Drawing Room,12,not stated,27,,yes,https://boutiqo.co/stays/the-goring-london
 The Goring,London,United Kingdom,The Garden Room,44,not stated,86,,,https://boutiqo.co/stays/the-goring-london
@@ -565,18 +635,26 @@ The Lanesborough,London,United Kingdom,,120,not stated,139,yes,,https://boutiqo.
 The Laslett,London,United Kingdom,The Henderson Bar,35,not stated,,,,https://boutiqo.co/stays/the-laslett-london
 The Park City Grand Plaza Kensington Hotel,London,United Kingdom,Conference Room,,,,,,https://boutiqo.co/stays/the-park-city-grand-plaza-kensington-hotel-london
 The Pilgrm,London,United Kingdom,Lounge,35,not stated,,,,https://boutiqo.co/stays/the-pilgrm-london
-The Prince Akatoki London,London,United Kingdom,The Prince Room,,,50,,yes,https://boutiqo.co/stays/the-prince-akatoki-london-london
+The Prince Akatoki London,London,United Kingdom,Prince Room,18,boardroom,50,,yes,https://boutiqo.co/stays/the-prince-akatoki-london-london
 The Queen's Gate Hotel,London,United Kingdom,,30,not stated,,,,https://boutiqo.co/stays/the-queen-s-gate-hotel-london
 The Queen's Gate Hotel,London,United Kingdom,,30,not stated,,,,https://boutiqo.co/stays/the-queen-s-gate-hotel-london
 "The Rathbone Hotel, Fitzrovia",London,United Kingdom,The Fitzroy Suite,12,not stated,,,yes,https://boutiqo.co/stays/the-rathbone-hotel-fitzrovia-london
 The Rookery,London,United Kingdom,The Library,,,,,,https://boutiqo.co/stays/the-rookery-london
 The Rookery,London,United Kingdom,The Boardroom,12,boardroom,,,,https://boutiqo.co/stays/the-rookery-london
+The Stafford London,London,United Kingdom,Sutherland Room,26,not stated,,,,https://boutiqo.co/stays/the-stafford-london-london
 The Stafford London,London,United Kingdom,The Panel Room,,,,,,https://boutiqo.co/stays/the-stafford-london-london
 The Stafford London,London,United Kingdom,The Pink Room,,,,yes,,https://boutiqo.co/stays/the-stafford-london-london
 The Welbeck Hotel,London,United Kingdom,,20,not stated,,,,https://boutiqo.co/stays/the-welbeck-hotel-london
+Bikube Lyon,Lyon,France,Co-working Lounge Room,24,classroom,142,yes,yes,https://boutiqo.co/stays/bikube-lyon-lyon
+Bikube Lyon,Lyon,France,Salle de réunion,10,chairs in rows,22,yes,yes,https://boutiqo.co/stays/bikube-lyon-lyon
+Bikube Lyon,Lyon,France,Rooftop Upper Conference Room,20,boardroom,84,yes,yes,https://boutiqo.co/stays/bikube-lyon-lyon
 Boscolo Lyon Hôtel & Spa,Lyon,France,Salon des Empereurs,,,,,,https://boutiqo.co/stays/boscolo-lyon-hotel-spa-lyon
 Boscolo Lyon Hôtel & Spa,Lyon,France,Grand Glass-Roofed Salon,,,,,,https://boutiqo.co/stays/boscolo-lyon-hotel-spa-lyon
 Boscolo Lyon Hôtel & Spa,Lyon,France,Salon Roma,,,,,,https://boutiqo.co/stays/boscolo-lyon-hotel-spa-lyon
+Collège Hôtel,Lyon,France,The Classroom,,,55,yes,yes,https://boutiqo.co/stays/college-hotel-lyon
+Collège Hôtel,Lyon,France,La salle des professeurs,,,18,yes,yes,https://boutiqo.co/stays/college-hotel-lyon
+Collège Hôtel,Lyon,France,La bibliothèque,,,35,,yes,https://boutiqo.co/stays/college-hotel-lyon
+Collège Hôtel,Lyon,France,The Canteen,,,85,,,https://boutiqo.co/stays/college-hotel-lyon
 Globe Et Cecil,Lyon,France,Club Cecil,,,100,,yes,https://boutiqo.co/stays/globe-et-cecil-lyon
 Hotel de l'Abbaye,Lyon,France,The meeting room,7,u-shape,25,yes,yes,https://boutiqo.co/stays/hotel-de-l-abbaye-lyon
 Hôtel Le Roosevelt Lyon,Lyon,France,Washington Room,30,not stated,,,,https://boutiqo.co/stays/hotel-le-roosevelt-lyon-lyon
@@ -589,32 +667,44 @@ Maison Nô,Lyon,France,Salle des Coffres,45,chairs in rows,75,,,https://boutiqo.
 Maison Nô,Lyon,France,Little Nô,12,chairs in rows,25,yes,,https://boutiqo.co/stays/maison-no-lyon
 "Villa Florentine, A Beauvallon Hotel & Spa",Lyon,France,,35,not stated,,yes,yes,https://boutiqo.co/stays/villa-florentine-a-beauvallon-hotel-spa-lyon
 Villa Maïa,Lyon,France,,17,u-shape,,,yes,https://boutiqo.co/stays/villa-maia-lyon
+1881 Madrid Ventas Hotel,Madrid,Spain,,200,not stated,,yes,,https://boutiqo.co/stays/1881-madrid-ventas-hotel-madrid
 7 Islas Hotel,Madrid,Spain,Sala Timanfaya,,,,,yes,https://boutiqo.co/stays/7-islas-hotel-madrid
 ARTIEM Madrid,Madrid,Spain,ECD 610,35,not stated,,yes,yes,https://boutiqo.co/stays/artiem-madrid-madrid
 ARTIEM Madrid,Madrid,Spain,ECD 290,16,not stated,,yes,yes,https://boutiqo.co/stays/artiem-madrid-madrid
 Claridge Madrid,Madrid,Spain,,180,not stated,,,,https://boutiqo.co/stays/claridge-madrid-madrid
 Gran Versalles,Madrid,Spain,Rome - Paris,18,u-shape,90,,yes,https://boutiqo.co/stays/gran-versalles-madrid
 Gran Versalles,Madrid,Spain,London lounge,18,u-shape,75,,yes,https://boutiqo.co/stays/gran-versalles-madrid
+Hospes Puerta de Alcala,Madrid,Spain,Salón Colón,21,u-shape,41,yes,,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+Hospes Puerta de Alcala,Madrid,Spain,Salón Neptuno,21,u-shape,44,yes,,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+Hospes Puerta de Alcala,Madrid,Spain,Salón Cibeles,12,boardroom,36,yes,,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+Hospes Puerta de Alcala,Madrid,Spain,Salón Alcalá,30,classroom,42,yes,,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+Hospes Puerta de Alcala,Madrid,Spain,Salón Retiro,12,boardroom,20,yes,,https://boutiqo.co/stays/hospes-puerta-de-alcala-madrid
+Hotel Sardinero Madrid,Madrid,Spain,Píquio,12,classroom,,,,https://boutiqo.co/stays/hotel-sardinero-madrid-madrid
+Hotel Sardinero Madrid,Madrid,Spain,El Puntal,24,classroom,,,,https://boutiqo.co/stays/hotel-sardinero-madrid-madrid
+Hotel Sardinero Madrid,Madrid,Spain,Magdalena,24,classroom,,,,https://boutiqo.co/stays/hotel-sardinero-madrid-madrid
+Hotel Sardinero Madrid,Madrid,Spain,Somo,15,classroom,,,,https://boutiqo.co/stays/hotel-sardinero-madrid-madrid
 Relais & Châteaux Heritage Madrid,Madrid,Spain,Covered patio,25,not stated,26,yes,,https://boutiqo.co/stays/relais-chateaux-heritage-madrid-madrid
 Relais & Châteaux Heritage Madrid,Madrid,Spain,Salón Carlos III,,,,yes,,https://boutiqo.co/stays/relais-chateaux-heritage-madrid-madrid
 Relais & Châteaux Heritage Madrid,Madrid,Spain,Meninas II / III,10,classroom,,,,https://boutiqo.co/stays/relais-chateaux-heritage-madrid-madrid
 Relais & Châteaux Hotel Orfila,Madrid,Spain,Tea Room,16,not stated,25,yes,,https://boutiqo.co/stays/relais-chateaux-hotel-orfila-madrid
 Suites Barrio de Salamanca,Madrid,Spain,Meeting Room,20,not stated,,,,https://boutiqo.co/stays/suites-barrio-de-salamanca-madrid
 The Principal Madrid,Madrid,Spain,Private Ático,,,,,,https://boutiqo.co/stays/the-principal-madrid-madrid
-"URSO Hotel & Spa, a Small Luxury Hotel of the World",Madrid,Spain,Saloncito Lobby,,,,yes,,https://boutiqo.co/stays/urso-hotel-spa-a-small-luxury-hotel-of-the-world-madrid
+"URSO Hotel & Spa, a Small Luxury Hotel of the World",Madrid,Spain,Saloncito Lobby,30,not stated,40,yes,,https://boutiqo.co/stays/urso-hotel-spa-a-small-luxury-hotel-of-the-world-madrid
 "URSO Hotel & Spa, a Small Luxury Hotel of the World",Madrid,Spain,Madrid and Mayrit function rooms,,,,,,https://boutiqo.co/stays/urso-hotel-spa-a-small-luxury-hotel-of-the-world-madrid
 "URSO Hotel & Spa, a Small Luxury Hotel of the World",Madrid,Spain,Ruiz de Luna,,,,,,https://boutiqo.co/stays/urso-hotel-spa-a-small-luxury-hotel-of-the-world-madrid
 Hotel MS Maestranza Málaga Centro,Malaga,Spain,La Proa,,,,yes,,https://boutiqo.co/stays/hotel-ms-maestranza-malaga-centro-malaga
 Mariposa Hotel Malaga,Malaga,Spain,Sala de reuniones,,,,,,https://boutiqo.co/stays/mariposa-hotel-malaga-malaga
 "Palacio Solecio, a Small Luxury Hotel of the World",Malaga,Spain,,50,not stated,,yes,,https://boutiqo.co/stays/palacio-solecio-a-small-luxury-hotel-of-the-world-malaga
+Gran Marbella Resort & Beach Club,Marbella,Spain,Sala Torcal,20,not stated,,,,https://boutiqo.co/stays/gran-marbella-resort-beach-club-marbella
+Óbal Hotel Marbella,Marbella,Spain,,80,not stated,,,,https://boutiqo.co/stays/obal-hotel-marbella-marbella
 C2 hôtel,Marseille,France,La Bulle Rouge,12,boardroom,,,,https://boutiqo.co/stays/c2-hotel-marseille
 chateau beaupin,Marseille,France,Meeting room,25,u-shape,,,yes,https://boutiqo.co/stays/chateau-beaupin-marseille
 Hôtel la Résidence du Vieux Port,Marseille,France,Ernest Lounge,,,40,yes,yes,https://boutiqo.co/stays/hotel-la-residence-du-vieux-port-marseille
 Hôtel la Résidence du Vieux Port,Marseille,France,Club Lounge,,,75,yes,,https://boutiqo.co/stays/hotel-la-residence-du-vieux-port-marseille
 Le Drips,Marseille,France,,80,not stated,,yes,yes,https://boutiqo.co/stays/le-drips-marseille
 Le Petit Nice Passedat - Relais & Châteaux,Marseille,France,,50,not stated,,,,https://boutiqo.co/stays/le-petit-nice-passedat-relais-chateaux-marseille
-21 House of Stories Navigli,Milan,Italy,The Hero,,,38,,,https://boutiqo.co/stays/21-house-of-stories-navigli-milan
-21 House of Stories Navigli,Milan,Italy,The Hero 419,,,48,,,https://boutiqo.co/stays/21-house-of-stories-navigli-milan
+21 House of Stories Navigli,Milan,Italy,The Hero,16,not stated,38,,,https://boutiqo.co/stays/21-house-of-stories-navigli-milan
+21 House of Stories Navigli,Milan,Italy,The Hero 419,20,not stated,48,,,https://boutiqo.co/stays/21-house-of-stories-navigli-milan
 Acca Palace - AA Hotels,Milan,Italy,Sala Visconti,,,70,yes,yes,https://boutiqo.co/stays/acca-palace-aa-hotels-milan
 Acca Palace - AA Hotels,Milan,Italy,Sala Brera,,,,yes,yes,https://boutiqo.co/stays/acca-palace-aa-hotels-milan
 Acca Palace - AA Hotels,Milan,Italy,,50,not stated,,,,https://boutiqo.co/stays/acca-palace-aa-hotels-milan
@@ -627,11 +717,17 @@ Bianca Maria Palace Hotel,Milan,Italy,Ludovico Meeting Room,30,not stated,,yes,y
 Bianca Maria Palace Hotel,Milan,Italy,Gio Ponti Meeting Room,,,,yes,,https://boutiqo.co/stays/bianca-maria-palace-hotel-milan
 Bianca Maria Palace Hotel,Milan,Italy,Fornasetti Meeting Room,130,not stated,,,yes,https://boutiqo.co/stays/bianca-maria-palace-hotel-milan
 Casa Cipriani Milano,Milan,Italy,The Hemingway,,,,,,https://boutiqo.co/stays/casa-cipriani-milano-milan
-"City Life Hotel Poliziano, by R Collection Hotels",Milan,Italy,Poliziano,,,,,yes,https://boutiqo.co/stays/city-life-hotel-poliziano-by-r-collection-hotels-milan
+"City Life Hotel Poliziano, by R Collection Hotels",Milan,Italy,Poliziano,80,not stated,,,yes,https://boutiqo.co/stays/city-life-hotel-poliziano-by-r-collection-hotels-milan
 "City Life Hotel Poliziano, by R Collection Hotels",Milan,Italy,Caravaggio,,,,,yes,https://boutiqo.co/stays/city-life-hotel-poliziano-by-r-collection-hotels-milan
 Glam Milano,Milan,Italy,SALA STYLE,40,not stated,40,,yes,https://boutiqo.co/stays/glam-milano-milan
 Glam Milano,Milan,Italy,SALA Chic,80,not stated,80,,yes,https://boutiqo.co/stays/glam-milano-milan
 Hotel Ariston,Milan,Italy,Meeting room,8,not stated,,,,https://boutiqo.co/stays/hotel-ariston-milan
+Hotel Berna,Milan,Italy,Sala Ginevra,60,not stated,80,yes,,https://boutiqo.co/stays/hotel-berna-milan
+Hotel Berna,Milan,Italy,Sala Zurigo,45,not stated,60,yes,,https://boutiqo.co/stays/hotel-berna-milan
+Hotel Berna,Milan,Italy,Sala Basilea,20,not stated,34,yes,,https://boutiqo.co/stays/hotel-berna-milan
+Hotel Berna,Milan,Italy,Sala Losanna,25,not stated,38,yes,,https://boutiqo.co/stays/hotel-berna-milan
+Hotel Berna,Milan,Italy,Sala Lugano,20,not stated,42,yes,,https://boutiqo.co/stays/hotel-berna-milan
+Hotel Berna,Milan,Italy,Sala Berna,15,not stated,26,yes,,https://boutiqo.co/stays/hotel-berna-milan
 Hotel Cavour,Milan,Italy,,50,not stated,,,,https://boutiqo.co/stays/hotel-cavour-milan
 Hotel Cristoforo Colombo Member of Preferred Hotels & Resorts,Milan,Italy,Sforza Meeting Room,10,boardroom,30,yes,yes,https://boutiqo.co/stays/hotel-cristoforo-colombo-member-of-preferred-hotels-resorts-milan
 Hotel Cristoforo Colombo Member of Preferred Hotels & Resorts,Milan,Italy,Leonardo Meeting Room,24,boardroom,50,yes,yes,https://boutiqo.co/stays/hotel-cristoforo-colombo-member-of-preferred-hotels-resorts-milan
@@ -639,7 +735,7 @@ Hotel Cristoforo Colombo Member of Preferred Hotels & Resorts,Milan,Italy,Viscon
 Hotel Crivi's,Milan,Italy,,20,not stated,,,yes,https://boutiqo.co/stays/hotel-crivi-s-milan
 Hotel Lombardia,Milan,Italy,,35,not stated,,yes,,https://boutiqo.co/stays/hotel-lombardia-milan
 Hotel Lombardia,Milan,Italy,Alberto Hall,140,chairs in rows,172,yes,yes,https://boutiqo.co/stays/hotel-lombardia-milan
-Hotel Manin,Milan,Italy,,,,,,yes,https://boutiqo.co/stays/hotel-manin-milan
+Hotel Manin,Milan,Italy,,90,not stated,,,yes,https://boutiqo.co/stays/hotel-manin-milan
 Hotel Marconi,Milan,Italy,Mari Meeting Room,,,65,yes,yes,https://boutiqo.co/stays/hotel-marconi-milan
 "Hotel Mentana, by R Collection Hotels",Milan,Italy,,10,boardroom,,,yes,https://boutiqo.co/stays/hotel-mentana-by-r-collection-hotels-milan
 Hotel Nasco,Milan,Italy,Sala CityLife,18,boardroom,28,yes,yes,https://boutiqo.co/stays/hotel-nasco-milan
@@ -649,10 +745,11 @@ Hotel Raffaello,Milan,Italy,,30,u-shape,,,,https://boutiqo.co/stays/hotel-raffae
 Hotel Sanpi Milano,Milan,Italy,,35,u-shape,64,,yes,https://boutiqo.co/stays/hotel-sanpi-milano-milan
 Hotel Sunflower,Milan,Italy,Sala Mozart,,,,yes,,https://boutiqo.co/stays/hotel-sunflower-milan
 Hotel Sunflower,Milan,Italy,Sala Rossini,,,,yes,,https://boutiqo.co/stays/hotel-sunflower-milan
+Hotel Viu Milan,Milan,Italy,VIU Suite,10,u-shape,110,,,https://boutiqo.co/stays/hotel-viu-milan-milan
 "Magna Pars l'Hotel à Parfum, Small Luxury Hotels of the World",Milan,Italy,Ambrosia Hall,50,not stated,,,,https://boutiqo.co/stays/magna-pars-l-hotel-a-parfum-small-luxury-hotels-of-the-world-milan
 "Magna Pars l'Hotel à Parfum, Small Luxury Hotels of the World",Milan,Italy,Nettare Hall,30,not stated,,,,https://boutiqo.co/stays/magna-pars-l-hotel-a-parfum-small-luxury-hotels-of-the-world-milan
 Maison Borella,Milan,Italy,Meeting Room,,,40,yes,yes,https://boutiqo.co/stays/maison-borella-milan
-Nu Hotel,Milan,Italy,Meeting Room,,,40,yes,,https://boutiqo.co/stays/nu-hotel-milan
+Nu Hotel,Milan,Italy,Meeting Room,10,boardroom,40,yes,,https://boutiqo.co/stays/nu-hotel-milan
 Nu Hotel,Milan,Italy,Balcony Room,,,75,yes,,https://boutiqo.co/stays/nu-hotel-milan
 Palazzo Parigi,Milan,Italy,Sala Cramer,12,not stated,,yes,,https://boutiqo.co/stays/palazzo-parigi-milan
 Palazzo Parigi,Milan,Italy,Sala Orientale,20,not stated,,yes,,https://boutiqo.co/stays/palazzo-parigi-milan
@@ -660,6 +757,7 @@ Palazzo Parigi,Milan,Italy,Sala della Lettura,30,not stated,,yes,,https://boutiq
 Portrait Milano - Lungarno Collection,Milan,Italy,Event Rooms,,,190,yes,,https://boutiqo.co/stays/portrait-milano-lungarno-collection-milan
 Savona 18 Suites - Member of Preferred Hotels & Resorts,Milan,Italy,,20,not stated,,yes,,https://boutiqo.co/stays/savona-18-suites-member-of-preferred-hotels-resorts-milan
 Smart Hotel Central,Milan,Italy,Sala Meeting,24,not stated,,,yes,https://boutiqo.co/stays/smart-hotel-central-milan
+The Corner Duomo Hotel,Milan,Italy,The Frame,20,u-shape,,yes,,https://boutiqo.co/stays/the-corner-duomo-hotel-milan
 The Glamore Milano Duomo,Milan,Italy,Sala dell’Orologio,,,,,,https://boutiqo.co/stays/the-glamore-milano-duomo-milan
 The Street Milano Duomo | a Design Boutique Hotel,Milan,Italy,,15,not stated,,yes,yes,https://boutiqo.co/stays/the-street-milano-duomo-a-design-boutique-hotel-milan
 Urban Hive Milano,Milan,Italy,Sala Vittoria,,,,,,https://boutiqo.co/stays/urban-hive-milano-milan
@@ -667,11 +765,14 @@ Urban Hive Milano,Milan,Italy,Magenta,,,,,,https://boutiqo.co/stays/urban-hive-m
 Urban Hive Milano,Milan,Italy,Sala Volta,,,,,,https://boutiqo.co/stays/urban-hive-milano-milan
 Alpen Hotel München,Munich,Germany,Mittenwald,25,boardroom,32,yes,yes,https://boutiqo.co/stays/alpen-hotel-munchen-munich
 Alpen Hotel München,Munich,Germany,Wilder Kaiser,24,not stated,40,yes,yes,https://boutiqo.co/stays/alpen-hotel-munchen-munich
-Ausbildungshotel St. Theresia,Munich,Germany,,,,,yes,yes,https://boutiqo.co/stays/ausbildungshotel-st-theresia-munich
+Ausbildungshotel St. Theresia,Munich,Germany,Moosach,45,not stated,84,yes,yes,https://boutiqo.co/stays/ausbildungshotel-st-theresia-munich
+Ausbildungshotel St. Theresia,Munich,Germany,Olympia,16,not stated,40,yes,yes,https://boutiqo.co/stays/ausbildungshotel-st-theresia-munich
+Ausbildungshotel St. Theresia,Munich,Germany,Neuhausen,12,not stated,28,yes,yes,https://boutiqo.co/stays/ausbildungshotel-st-theresia-munich
 AWA Hotel,Munich,Germany,AWA Event Room,25,not stated,93,,,https://boutiqo.co/stays/awa-hotel-munich
 AWA Hotel,Munich,Germany,Eisbach Event Room,10,not stated,23,,,https://boutiqo.co/stays/awa-hotel-munich
 Boutique Hotel Germania,Munich,Germany,Conference room,17,not stated,,,yes,https://boutiqo.co/stays/boutique-hotel-germania-munich
 Design-Hotel JAMS,Munich,Germany,,14,not stated,,,,https://boutiqo.co/stays/design-hotel-jams-munich
+Drei Löwen Hotel,Munich,Germany,,100,not stated,,,,https://boutiqo.co/stays/drei-lowen-hotel-munich
 Drei Löwen Hotel,Munich,Germany,Tagungsraum,,,,,yes,https://boutiqo.co/stays/drei-lowen-hotel-munich
 Drei Löwen Hotel,Munich,Germany,Palmengarten,,,,,,https://boutiqo.co/stays/drei-lowen-hotel-munich
 Hotel Königstein,Munich,Germany,Conference room,20,not stated,,yes,yes,https://boutiqo.co/stays/hotel-konigstein-munich
@@ -712,6 +813,7 @@ San Francesco al Monte,Naples,Italy,Refettorio,180,not stated,140,,,https://bout
 Smart Hotel Napoli,Naples,Italy,Meeting Room,60,not stated,,,yes,https://boutiqo.co/stays/smart-hotel-napoli-naples
 Stelle Hotel The Businest,Naples,Italy,Sala Gallery,,,,,yes,https://boutiqo.co/stays/stelle-hotel-the-businest-naples
 Stelle Hotel The Businest,Naples,Italy,Sala Pietrarsa,,,,,yes,https://boutiqo.co/stays/stelle-hotel-the-businest-naples
+Boscolo Nice Hotel & Spa,Nice,France,Salon Opéra,12,not stated,,yes,,https://boutiqo.co/stays/boscolo-nice-hotel-spa-nice
 Gounod Hotel,Nice,France,,,,37,,,https://boutiqo.co/stays/gounod-hotel-nice
 Hotel Beau Rivage,Nice,France,Salon Galet,15,not stated,18,yes,yes,https://boutiqo.co/stays/hotel-beau-rivage-nice
 Hotel Beau Rivage,Nice,France,Blue chair lounge,,,16,yes,yes,https://boutiqo.co/stays/hotel-beau-rivage-nice
@@ -725,6 +827,7 @@ Résidence Aston la Scala,Nice,France,Cesar,30,not stated,32,yes,,https://boutiq
 Résidence Aston la Scala,Nice,France,Klein,50,not stated,38,yes,,https://boutiqo.co/stays/residence-aston-la-scala-nice
 Résidence Aston la Scala,Nice,France,Vigny,50,not stated,38,yes,,https://boutiqo.co/stays/residence-aston-la-scala-nice
 Servotel Saint-Vincent,Nice,France,,,,,yes,yes,https://boutiqo.co/stays/servotel-saint-vincent-nice
+Westminster Hotel & Spa Nice,Nice,France,,180,not stated,,,,https://boutiqo.co/stays/westminster-hotel-spa-nice-nice
 Westminster Hotel & Spa Nice,Nice,France,Meyerbeer,,,,,,https://boutiqo.co/stays/westminster-hotel-spa-nice-nice
 Westminster Hotel & Spa Nice,Nice,France,Masséna,,,,,,https://boutiqo.co/stays/westminster-hotel-spa-nice-nice
 Westminster Hotel & Spa Nice,Nice,France,Victoire,,,,,,https://boutiqo.co/stays/westminster-hotel-spa-nice-nice
@@ -791,6 +894,8 @@ Fauchon L'Hotel Paris,Paris,France,Jardin des Thés,15,u-shape,70,yes,,https://b
 Grand Hôtel Du Palais Royal,Paris,France,Conference room,,,,,,https://boutiqo.co/stays/grand-hotel-du-palais-royal-paris
 Hôtel Aiglon,Paris,France,,15,not stated,,,,https://boutiqo.co/stays/hotel-aiglon-paris
 Hôtel Artus,Paris,France,Artus Cellar,,,,,,https://boutiqo.co/stays/hotel-artus-paris
+Hôtel Bel Ami,Paris,France,Salon Maupassant,80,not stated,105,,,https://boutiqo.co/stays/hotel-bel-ami-paris
+Hôtel Bel Ami,Paris,France,Salon 1885,20,not stated,23,,,https://boutiqo.co/stays/hotel-bel-ami-paris
 Hotel Bleu de Grenelle - Tour Eiffel,Paris,France,,8,boardroom,,,yes,https://boutiqo.co/stays/hotel-bleu-de-grenelle-tour-eiffel-paris
 Hotel Bleu de Grenelle - Tour Eiffel,Paris,France,Salon Caché,,,,,yes,https://boutiqo.co/stays/hotel-bleu-de-grenelle-tour-eiffel-paris
 Hôtel Château Frontenac,Paris,France,,25,u-shape,50,yes,yes,https://boutiqo.co/stays/hotel-chateau-frontenac-paris
@@ -812,7 +917,7 @@ Hôtel Pont Royal,Paris,France,The Imprimatur Fair,14,u-shape,40,yes,yes,https:/
 Hôtel Pont Royal,Paris,France,The Mosaic Show,45,not stated,64,yes,yes,https://boutiqo.co/stays/hotel-pont-royal-paris
 Hotel Providence Paris,Paris,France,Salon,24,not stated,,,,https://boutiqo.co/stays/hotel-providence-paris-paris
 Hotel Providence Paris,Paris,France,Restaurant,40,not stated,,,,https://boutiqo.co/stays/hotel-providence-paris-paris
-Hôtel Regina Louvre,Paris,France,Dauphin Function Room,,,,yes,yes,https://boutiqo.co/stays/hotel-regina-louvre-paris
+Hôtel Regina Louvre,Paris,France,Marsan,45,classroom,,yes,yes,https://boutiqo.co/stays/hotel-regina-louvre-paris
 Hôtel Regina Louvre,Paris,France,Saint Honoré Function Room,,,,yes,yes,https://boutiqo.co/stays/hotel-regina-louvre-paris
 Hôtel Regina Louvre,Paris,France,Jeanne Function Room,,,,,yes,https://boutiqo.co/stays/hotel-regina-louvre-paris
 Hôtel Saint-Pétersbourg Opéra & Spa,Paris,France,Concorde room,40,chairs in rows,50,yes,yes,https://boutiqo.co/stays/hotel-saint-petersbourg-opera-spa-paris
@@ -826,11 +931,16 @@ Hôtel Vernet Champs Elysées Paris,Paris,France,Salon Signature,15,not stated,3
 Hôtel Vernet Champs Elysées Paris,Paris,France,Salon Iconic,10,not stated,11,,yes,https://boutiqo.co/stays/hotel-vernet-champs-elysees-paris-paris
 L'Empire Paris - Louvre,Paris,France,Suite Joséphine,20,not stated,,,,https://boutiqo.co/stays/l-empire-paris-louvre-paris
 Le Grand Hôtel de Normandie,Paris,France,,18,boardroom,,,yes,https://boutiqo.co/stays/le-grand-hotel-de-normandie-paris
-Le Littré,Paris,France,,,,,yes,,https://boutiqo.co/stays/le-littre-paris
+Le Littré,Paris,France,Le Littré,24,u-shape,52,yes,,https://boutiqo.co/stays/le-littre-paris
+Le Littré,Paris,France,Blaise,12,boardroom,30,yes,yes,https://boutiqo.co/stays/le-littre-paris
+Le Littré,Paris,France,Parnasse,8,boardroom,16,,,https://boutiqo.co/stays/le-littre-paris
 Maison Mère,Paris,France,Coworking space (privatised),,,,,,https://boutiqo.co/stays/maison-mere-paris
+Normandy Le Chantier,Paris,France,Il Palazzo,,,130,,,https://boutiqo.co/stays/normandy-le-chantier-paris
+Normandy Le Chantier,Paris,France,Salon Louvre,,,60,,,https://boutiqo.co/stays/normandy-le-chantier-paris
+Normandy Le Chantier,Paris,France,Salon Opéra,,,35,,,https://boutiqo.co/stays/normandy-le-chantier-paris
+"Terrass"" Hotel",Paris,France,,32,classroom,92,yes,yes,https://boutiqo.co/stays/terrass-hotel-paris
+"Terrass"" Hotel",Paris,France,,32,classroom,92,yes,yes,https://boutiqo.co/stays/terrass-hotel-paris
 "Terrass"" Hotel",Paris,France,Loft,,,200,,yes,https://boutiqo.co/stays/terrass-hotel-paris
-"Terrass"" Hotel",Paris,France,,,,92,,yes,https://boutiqo.co/stays/terrass-hotel-paris
-"Terrass"" Hotel",Paris,France,,,,92,,yes,https://boutiqo.co/stays/terrass-hotel-paris
 Axis Porto Business & Spa Hotel,Porto,Portugal,,110,chairs in rows,,,yes,https://boutiqo.co/stays/axis-porto-business-spa-hotel-porto
 Hotel Cristal Porto,Porto,Portugal,Ónix Room,80,chairs in rows,140,yes,yes,https://boutiqo.co/stays/hotel-cristal-porto-porto
 Hotel da Música,Porto,Portugal,Amy Winehouse Room,12,classroom,21,,yes,https://boutiqo.co/stays/hotel-da-musica-porto
@@ -883,6 +993,7 @@ Maximilian Hotel,Prague,Czechia,Library,,,,yes,,https://boutiqo.co/stays/maximil
 Michelangelo Grand Hotel,Prague,Czechia,Konferenzraum,50,u-shape,80,,yes,https://boutiqo.co/stays/michelangelo-grand-hotel-prague
 MOODs boutique hotel,Prague,Czechia,Conference room,40,not stated,80,yes,yes,https://boutiqo.co/stays/moods-boutique-hotel-prague
 MOSAIC HOUSE Design Hotel,Prague,Czechia,WORKSPACE,,,41,yes,yes,https://boutiqo.co/stays/mosaic-house-design-hotel-prague
+Salvator Boutique Hotel,Prague,Czechia,,40,not stated,,,,https://boutiqo.co/stays/salvator-boutique-hotel-prague
 The Hotel Fitzgerald,Prague,Czechia,Conference Hall,50,u-shape,123,yes,yes,https://boutiqo.co/stays/the-hotel-fitzgerald-prague
 The President,Prague,Czechia,Havel,10,not stated,32,,,https://boutiqo.co/stays/the-president-prague
 The President,Prague,Czechia,Neruda II,18,not stated,26,,,https://boutiqo.co/stays/the-president-prague
@@ -891,8 +1002,11 @@ The President,Prague,Czechia,Neruda I,100,chairs in rows,100,,,https://boutiqo.c
 "101 Hotel, a Member of Design Hotels",Reykjavik,Iceland,Board room,12,not stated,,,yes,https://boutiqo.co/stays/101-hotel-a-member-of-design-hotels-reykjavik
 "101 Hotel, a Member of Design Hotels",Reykjavik,Iceland,Red Room,40,not stated,,,yes,https://boutiqo.co/stays/101-hotel-a-member-of-design-hotels-reykjavik
 Exeter Hotel,Reykjavik,Iceland,Meeting Room,10,not stated,,,yes,https://boutiqo.co/stays/exeter-hotel-reykjavik
+Hotel Borg by Keahotels,Reykjavik,Iceland,Karólína Suite,50,u-shape,,,yes,https://boutiqo.co/stays/hotel-borg-by-keahotels-reykjavik
+Hotel Borg by Keahotels,Reykjavik,Iceland,The Golden Hall,130,chairs in rows,,,yes,https://boutiqo.co/stays/hotel-borg-by-keahotels-reykjavik
 Hotel Eyja,Reykjavik,Iceland,Gathering Space,15,not stated,,,yes,https://boutiqo.co/stays/hotel-eyja-reykjavik
 Hotel Holt - The Art Hotel,Reykjavik,Iceland,Þingholt,30,boardroom,,,yes,https://boutiqo.co/stays/hotel-holt-the-art-hotel-reykjavik
+Hotel Reykjavik Centrum,Reykjavik,Iceland,Forsetastofa,16,not stated,33,,,https://boutiqo.co/stays/hotel-reykjavik-centrum-reykjavik
 Sand Hotel by Keahotels,Reykjavik,Iceland,Meeting room at Sand Hotel,15,not stated,,,yes,https://boutiqo.co/stays/sand-hotel-by-keahotels-reykjavik
 47 Boutique Hotel,Rome,Italy,47 Arena,25,chairs in rows,,,yes,https://boutiqo.co/stays/47-boutique-hotel-rome
 47 Boutique Hotel,Rome,Italy,Strategy Room,12,boardroom,,yes,yes,https://boutiqo.co/stays/47-boutique-hotel-rome
@@ -905,14 +1019,15 @@ Bettoja Hotel Atlantico,Rome,Italy,,,,,yes,,https://boutiqo.co/stays/bettoja-hot
 Corso 281 Luxury Suites,Rome,Italy,Business area living room,,,,,yes,https://boutiqo.co/stays/corso-281-luxury-suites-rome
 Demetra Hotel,Rome,Italy,Chloe,12,not stated,,,yes,https://boutiqo.co/stays/demetra-hotel-rome
 Demetra Hotel,Rome,Italy,Thermasia,12,not stated,,,yes,https://boutiqo.co/stays/demetra-hotel-rome
+Gioberti Art Hotel,Rome,Italy,,,,30,,,https://boutiqo.co/stays/gioberti-art-hotel-rome
 Harry's Bar Trevi Hotel & Restaurant,Rome,Italy,Cinema Trevi Hall,90,chairs in rows,,,yes,https://boutiqo.co/stays/harry-s-bar-trevi-hotel-restaurant-rome
 Harry's Bar Trevi Hotel & Restaurant,Rome,Italy,Restaurant Private Hall,14,not stated,,,,https://boutiqo.co/stays/harry-s-bar-trevi-hotel-restaurant-rome
 Hassler Roma,Rome,Italy,Salone Medici,,,,,,https://boutiqo.co/stays/hassler-roma-rome
 Horti 14,Rome,Italy,The Garden Hall,70,chairs in rows,,,yes,https://boutiqo.co/stays/horti-14-rome
 Hotel dei Borgognoni,Rome,Italy,Sala Borgognoni,80,not stated,,,,https://boutiqo.co/stays/hotel-dei-borgognoni-rome
 Hotel dei Borgognoni,Rome,Italy,Salotto Bufalo,,,,,,https://boutiqo.co/stays/hotel-dei-borgognoni-rome
-Hotel dei Mellini,Rome,Italy,Mellini Meeting Room,,,,,,https://boutiqo.co/stays/hotel-dei-mellini-rome
-Hotel dei Mellini,Rome,Italy,Clementi Meeting Room,,,,,,https://boutiqo.co/stays/hotel-dei-mellini-rome
+Hotel dei Mellini,Rome,Italy,Mellini Meeting Room,60,not stated,60,yes,,https://boutiqo.co/stays/hotel-dei-mellini-rome
+Hotel dei Mellini,Rome,Italy,Clementi Meeting Room,25,not stated,32,yes,,https://boutiqo.co/stays/hotel-dei-mellini-rome
 Hotel Forum,Rome,Italy,Conference Room,30,u-shape,,,,https://boutiqo.co/stays/hotel-forum-rome
 Hotel Nazionale,Rome,Italy,Capranichetta,45,boardroom,123,,,https://boutiqo.co/stays/hotel-nazionale-rome
 Hotel Nazionale,Rome,Italy,Cristallo,24,boardroom,80,,,https://boutiqo.co/stays/hotel-nazionale-rome
@@ -929,10 +1044,12 @@ Palazzo Dama,Rome,Italy,Bow Window Room,,,,,,https://boutiqo.co/stays/palazzo-da
 Palazzo Ripetta,Rome,Italy,Privé Meeting,,,,,,https://boutiqo.co/stays/palazzo-ripetta-rome
 River Palace Hotel,Rome,Italy,Meeting Room,15,boardroom,32,yes,yes,https://boutiqo.co/stays/river-palace-hotel-rome
 Rome Life Hotel,Rome,Italy,Nazionale Spazio Eventi,,,400,,,https://boutiqo.co/stays/rome-life-hotel-rome
+The Hive Hotel,Rome,Italy,,300,not stated,,,,https://boutiqo.co/stays/the-hive-hotel-rome
 The Major Hotel,Rome,Italy,Bernini Hall,50,chairs in rows,60,yes,,https://boutiqo.co/stays/the-major-hotel-rome
 Twentyone Hotel,Rome,Italy,Sala Meeting,25,chairs in rows,,yes,yes,https://boutiqo.co/stays/twentyone-hotel-rome
 Altstadthotel Wolf-Dietrich,Salzburg,Austria,,6,not stated,,,,https://boutiqo.co/stays/altstadthotel-wolf-dietrich-salzburg
 arte Hotel Salzburg,Salzburg,Austria,,,,150,,yes,https://boutiqo.co/stays/arte-hotel-salzburg-salzburg
+artHotel Blaue Gans,Salzburg,Austria,Glasshouse,8,not stated,30,yes,yes,https://boutiqo.co/stays/arthotel-blaue-gans-salzburg
 artHotel Blaue Gans,Salzburg,Austria,Wine Archive,20,u-shape,,,yes,https://boutiqo.co/stays/arthotel-blaue-gans-salzburg
 COOL MAMA Hotel Salzburg,Salzburg,Austria,,130,chairs in rows,,yes,yes,https://boutiqo.co/stays/cool-mama-hotel-salzburg-salzburg
 Design Hotel zum Hirschen Salzburg,Salzburg,Austria,S02,18,not stated,,yes,yes,https://boutiqo.co/stays/design-hotel-zum-hirschen-salzburg-salzburg
@@ -944,7 +1061,9 @@ Hotel Gasthof Brandstätter,Salzburg,Austria,Schützenstuben 2,15,not stated,45,
 Hotel Gasthof Brandstätter,Salzburg,Austria,Schützenstube 1,10,not stated,37,,yes,https://boutiqo.co/stays/hotel-gasthof-brandstatter-salzburg
 Hotel Gasthof Brandstätter,Salzburg,Austria,Kaminstube,6,not stated,13,yes,yes,https://boutiqo.co/stays/hotel-gasthof-brandstatter-salzburg
 Hotel Gerl,Salzburg,Austria,GERL’s meeting room,14,not stated,,,yes,https://boutiqo.co/stays/hotel-gerl-salzburg
+Hotel Heffterhof,Salzburg,Austria,,220,not stated,,,,https://boutiqo.co/stays/hotel-heffterhof-salzburg
 Hotel Sacher Salzburg,Salzburg,Austria,Wintergarten Meeting Room,140,chairs in rows,,,,https://boutiqo.co/stays/hotel-sacher-salzburg-salzburg
+Hotel Schloss Leopoldskron,Salzburg,Austria,Max Reinhardt Library,50,not stated,,,,https://boutiqo.co/stays/hotel-schloss-leopoldskron-salzburg
 Hotel Schloss Leopoldskron,Salzburg,Austria,Fellows Hall,,,,yes,,https://boutiqo.co/stays/hotel-schloss-leopoldskron-salzburg
 Hotel Schloss Mönchstein,Salzburg,Austria,Gotischer Salon,,,,,,https://boutiqo.co/stays/hotel-schloss-monchstein-salzburg
 Hotel Schloss Mönchstein,Salzburg,Austria,Mönchstein Saal,,,,,,https://boutiqo.co/stays/hotel-schloss-monchstein-salzburg
@@ -952,6 +1071,7 @@ Hotel Stein - Adults Only,Salzburg,Austria,Tagungsräume (ground floor),30,not s
 Johannes Schlössl - Gästehaus der Pallottiner am Mönchsberg,Salzburg,Austria,Pallottisaal,90,chairs in rows,,,yes,https://boutiqo.co/stays/johannes-schlossl-gastehaus-der-pallottiner-am-monchsberg-salzburg
 Johannes Schlössl - Gästehaus der Pallottiner am Mönchsberg,Salzburg,Austria,Mönchsbergsaal,30,chairs in rows,,,yes,https://boutiqo.co/stays/johannes-schlossl-gastehaus-der-pallottiner-am-monchsberg-salzburg
 Johannes Schlössl - Gästehaus der Pallottiner am Mönchsberg,Salzburg,Austria,Nonnbergsaal,30,not stated,,,yes,https://boutiqo.co/stays/johannes-schlossl-gastehaus-der-pallottiner-am-monchsberg-salzburg
+Magazin Rooms,Salzburg,Austria,Glasgalerie,,,,yes,,https://boutiqo.co/stays/magazin-rooms-salzburg
 Romantik Hotel Die Gersberg Alm mit Panoramablick auf Salzburg und Outdoor Pool ab Mai,Salzburg,Austria,Kapuzinerberg,18,u-shape,49,,yes,https://boutiqo.co/stays/romantik-hotel-die-gersberg-alm-mit-panoramablick-auf-salzburg-und-outdoor-pool-ab-mai-salzburg
 Romantik Hotel Die Gersberg Alm mit Panoramablick auf Salzburg und Outdoor Pool ab Mai,Salzburg,Austria,Heuberg,20,u-shape,70,,yes,https://boutiqo.co/stays/romantik-hotel-die-gersberg-alm-mit-panoramablick-auf-salzburg-und-outdoor-pool-ab-mai-salzburg
 Romantik Hotel Die Gersberg Alm mit Panoramablick auf Salzburg und Outdoor Pool ab Mai,Salzburg,Austria,Mönchsberg,26,u-shape,97,,yes,https://boutiqo.co/stays/romantik-hotel-die-gersberg-alm-mit-panoramablick-auf-salzburg-und-outdoor-pool-ab-mai-salzburg
@@ -963,7 +1083,14 @@ Hotel Tres Reyes San Sebastián,San Sebastian,Spain,Donostia Room,,,,,,https://b
 Hotel Tres Reyes San Sebastián,San Sebastian,Spain,,30,classroom,,,,https://boutiqo.co/stays/hotel-tres-reyes-san-sebastian-san-sebastian
 Apeiron Blue Santorini - Sustainable Adults Only 14+,Santorini,Greece,Conference room,18,not stated,,,,https://boutiqo.co/stays/apeiron-blue-santorini-sustainable-adults-only-14-santorini
 Alcázar de María,Seville,Spain,Multi-function room with views,20,u-shape,,yes,,https://boutiqo.co/stays/alcazar-de-maria-seville
+EME Catedral Mercer Hotel,Seville,Spain,,50,not stated,,,yes,https://boutiqo.co/stays/eme-catedral-mercer-hotel-seville
 EME Catedral Mercer Hotel,Seville,Spain,The Baths Room,,,,,yes,https://boutiqo.co/stays/eme-catedral-mercer-hotel-seville
+"Hospes Las Casas del Rey de Baeza, a Member of Design Hotels",Seville,Spain,Biblioteca,12,classroom,30,yes,,https://boutiqo.co/stays/hospes-las-casas-del-rey-de-baeza-a-member-of-design-hotels-seville
+"Hospes Las Casas del Rey de Baeza, a Member of Design Hotels",Seville,Spain,Salón de Juegos,27,classroom,45,yes,,https://boutiqo.co/stays/hospes-las-casas-del-rey-de-baeza-a-member-of-design-hotels-seville
+Hotel Bécquer,Seville,Spain,Murillo,,,,,,https://boutiqo.co/stays/hotel-becquer-seville
+Hotel Bécquer,Seville,Spain,Velázquez,,,,,,https://boutiqo.co/stays/hotel-becquer-seville
+Hotel Bécquer,Seville,Spain,Bécquer,,,,,,https://boutiqo.co/stays/hotel-becquer-seville
+Hotel Bécquer,Seville,Spain,Romántico,,,,,,https://boutiqo.co/stays/hotel-becquer-seville
 Hotel Casa Palacio Don Ramon,Seville,Spain,Invernadero Lounge,,,,yes,,https://boutiqo.co/stays/hotel-casa-palacio-don-ramon-seville
 Hotel Casa Palacio Don Ramon,Seville,Spain,TV Room,,,,,yes,https://boutiqo.co/stays/hotel-casa-palacio-don-ramon-seville
 Hotel Doña María,Seville,Spain,Function Room,,,,yes,yes,https://boutiqo.co/stays/hotel-dona-maria-seville
@@ -972,6 +1099,8 @@ Hotel Lobby,Seville,Spain,Sala Comedor,35,not stated,,,yes,https://boutiqo.co/st
 Hotel Lobby,Seville,Spain,Herons Room,,,27,yes,,https://boutiqo.co/stays/hotel-lobby-seville
 Hotel Ribera de Triana,Seville,Spain,,250,not stated,360,,,https://boutiqo.co/stays/hotel-ribera-de-triana-seville
 Legado Magdalena Hotel,Seville,Spain,Private meeting room,12,not stated,,yes,,https://boutiqo.co/stays/legado-magdalena-hotel-seville
+Mercer Plaza Sevilla,Seville,Spain,Biblioteca,12,boardroom,,,,https://boutiqo.co/stays/mercer-plaza-sevilla-seville
+Mercer Plaza Sevilla,Seville,Spain,Cristalera,25,boardroom,,,,https://boutiqo.co/stays/mercer-plaza-sevilla-seville
 Plácido y Grata,Seville,Spain,Meeting Room,18,not stated,45,,yes,https://boutiqo.co/stays/placido-y-grata-seville
 Ara Maris Hotel & Spa,Sorrento,Italy,,20,chairs in rows,,,,https://boutiqo.co/stays/ara-maris-hotel-spa-sorrento
 Ara Maris Hotel & Spa,Sorrento,Italy,,50,chairs in rows,,,,https://boutiqo.co/stays/ara-maris-hotel-spa-sorrento
@@ -1011,6 +1140,7 @@ Backstage Hotel Stockholm,Stockholm,Sweden,The Loft,10,not stated,70,,yes,https:
 "Bank Hotel, a Member of Small Luxury Hotels",Stockholm,Sweden,La Cour,,,,yes,,https://boutiqo.co/stays/bank-hotel-a-member-of-small-luxury-hotels-stockholm
 "Bank Hotel, a Member of Small Luxury Hotels",Stockholm,Sweden,La Voûte,,,,,,https://boutiqo.co/stays/bank-hotel-a-member-of-small-luxury-hotels-stockholm
 Berns Hotel – Boutique Hotel in the heart of Stockholm,Stockholm,Sweden,Kammarsalen,,,,,,https://boutiqo.co/stays/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm
+Freys Hotel,Stockholm,Sweden,,63,chairs in rows,,,,https://boutiqo.co/stays/freys-hotel-stockholm
 Hotel Hellsten,Stockholm,Sweden,Pelarsalen,20,u-shape,,,yes,https://boutiqo.co/stays/hotel-hellsten-stockholm
 Hotel Hellsten,Stockholm,Sweden,Styrelserummet,12,not stated,,,yes,https://boutiqo.co/stays/hotel-hellsten-stockholm
 Hotel Hellsten,Stockholm,Sweden,Ramverkstan,10,boardroom,,,yes,https://boutiqo.co/stays/hotel-hellsten-stockholm
@@ -1030,6 +1160,12 @@ The Sparrow Hotel,Stockholm,Sweden,Le Salon,12,not stated,45,,,https://boutiqo.c
 The Sparrow Hotel,Stockholm,Sweden,La Bibliothèque,6,not stated,15,,yes,https://boutiqo.co/stays/the-sparrow-hotel-stockholm
 Ulfsunda Slott,Stockholm,Sweden,Rikssalen,100,not stated,,,,https://boutiqo.co/stays/ulfsunda-slott-stockholm
 Villa Dahlia,Stockholm,Sweden,Bellagio,12,not stated,,,,https://boutiqo.co/stays/villa-dahlia-stockholm
+Villa Källhagen,Stockholm,Sweden,Eken,40,classroom,108,,yes,https://boutiqo.co/stays/villa-kallhagen-stockholm
+Villa Källhagen,Stockholm,Sweden,Röda Stugan,10,boardroom,37,,yes,https://boutiqo.co/stays/villa-kallhagen-stockholm
+Villa Källhagen,Stockholm,Sweden,Verandan,30,boardroom,75,yes,yes,https://boutiqo.co/stays/villa-kallhagen-stockholm
+Villa Källhagen,Stockholm,Sweden,Vinkällaren,15,boardroom,38,,yes,https://boutiqo.co/stays/villa-kallhagen-stockholm
+Villa Källhagen,Stockholm,Sweden,Visionen,40,classroom,65,,yes,https://boutiqo.co/stays/villa-kallhagen-stockholm
+Villa Källhagen,Stockholm,Sweden,Dialogen,8,boardroom,18,,,https://boutiqo.co/stays/villa-kallhagen-stockholm
 Centennial Nexus Hotel Tallinn,Tallinn,Estonia,Visio,100,chairs in rows,105,yes,yes,https://boutiqo.co/stays/centennial-nexus-hotel-tallinn-tallinn
 Centennial Nexus Hotel Tallinn,Tallinn,Estonia,Motivaatio,70,chairs in rows,70,yes,yes,https://boutiqo.co/stays/centennial-nexus-hotel-tallinn-tallinn
 Centennial Nexus Hotel Tallinn,Tallinn,Estonia,Inspiraatio,30,chairs in rows,35,yes,yes,https://boutiqo.co/stays/centennial-nexus-hotel-tallinn-tallinn
@@ -1044,6 +1180,7 @@ Nunne Boutique Hotel,Tallinn,Estonia,Seminar room,20,u-shape,58,,yes,https://bou
 The von Stackelberg Hotel Tallinn,Tallinn,Estonia,Carriage House,120,chairs in rows,150,,,https://boutiqo.co/stays/the-von-stackelberg-hotel-tallinn-tallinn
 The von Stackelberg Hotel Tallinn,Tallinn,Estonia,Alexandrine,20,chairs in rows,28,,,https://boutiqo.co/stays/the-von-stackelberg-hotel-tallinn-tallinn
 Hotel Conqueridor,Valencia,Spain,Garci,15,u-shape,55,yes,yes,https://boutiqo.co/stays/hotel-conqueridor-valencia
+Ai Mori d'Oriente,Venice,Italy,,20,not stated,,,,https://boutiqo.co/stays/ai-mori-d-oriente-venice
 Ca' Nigra Lagoon Resort,Venice,Italy,Sala dei Putti,50,not stated,,,,https://boutiqo.co/stays/ca-nigra-lagoon-resort-venice
 Ca' Nigra Lagoon Resort,Venice,Italy,Meeting room,20,u-shape,,,,https://boutiqo.co/stays/ca-nigra-lagoon-resort-venice
 Ca' Sagredo,Venice,Italy,Music Ballroom,,,156,yes,yes,https://boutiqo.co/stays/ca-sagredo-venice
@@ -1052,6 +1189,8 @@ Hotel Amadeus,Venice,Italy,Mozart Maxi Room,40,boardroom,,,yes,https://boutiqo.c
 Hotel Giorgione,Venice,Italy,,24,not stated,,,,https://boutiqo.co/stays/hotel-giorgione-venice
 Hotel Palazzetto Madonna,Venice,Italy,,20,not stated,,,,https://boutiqo.co/stays/hotel-palazzetto-madonna-venice
 Hotel Saturnia & International,Venice,Italy,Tiepolo Room,50,not stated,55,,yes,https://boutiqo.co/stays/hotel-saturnia-international-venice
+Sina Centurion Palace,Venice,Italy,Canal Grande Room,50,not stated,51,,,https://boutiqo.co/stays/sina-centurion-palace-venice
+Sina Centurion Palace,Venice,Italy,Antinoo's Banqueting,80,not stated,99,,,https://boutiqo.co/stays/sina-centurion-palace-venice
 Hotel Accademia,Verona,Italy,Sala Accademia,,,,yes,,https://boutiqo.co/stays/hotel-accademia-verona
 Hotel Gabbia D'Oro,Verona,Italy,Biblioteca,9,not stated,,,,https://boutiqo.co/stays/hotel-gabbia-d-oro-verona
 Hotel Giberti & Spa,Verona,Italy,Sala Giberti,30,boardroom,,yes,yes,https://boutiqo.co/stays/hotel-giberti-spa-verona
@@ -1064,6 +1203,8 @@ Hotel San Marco Fitness Pool & Spa,Verona,Italy,Red,15,not stated,45,yes,yes,htt
 Hotel San Marco Fitness Pool & Spa,Verona,Italy,Orange,60,not stated,63,yes,yes,https://boutiqo.co/stays/hotel-san-marco-fitness-pool-spa-verona
 Hotel San Marco Fitness Pool & Spa,Verona,Italy,Blue,100,not stated,165,yes,yes,https://boutiqo.co/stays/hotel-san-marco-fitness-pool-spa-verona
 Hotel San Pietro,Verona,Italy,Sala Cristallo,20,boardroom,,yes,yes,https://boutiqo.co/stays/hotel-san-pietro-verona
+Almanac Palais Vienna,Vienna,Austria,Atrium,40,classroom,,,yes,https://boutiqo.co/stays/almanac-palais-vienna-vienna
+Almanac Palais Vienna,Vienna,Austria,Library,16,classroom,,,yes,https://boutiqo.co/stays/almanac-palais-vienna-vienna
 ARTIST Boutique Hotel,Vienna,Austria,Conference Salon,14,not stated,,yes,yes,https://boutiqo.co/stays/artist-boutique-hotel-vienna
 Austria Classic Hotel Wien,Vienna,Austria,,12,not stated,23,,yes,https://boutiqo.co/stays/austria-classic-hotel-wien-vienna
 Boutique Hotel Am Stephansplatz,Vienna,Austria,MATTEO,35,chairs in rows,61,yes,yes,https://boutiqo.co/stays/boutique-hotel-am-stephansplatz-vienna
@@ -1078,9 +1219,12 @@ Graben Hotel,Vienna,Austria,Salon Altenberg,,,,,,https://boutiqo.co/stays/graben
 Henriette Stadthotel Vienna,Vienna,Austria,Ideenraum & Bibliothek,24,u-shape,53,,,https://boutiqo.co/stays/henriette-stadthotel-vienna-vienna
 Henriette Stadthotel Vienna,Vienna,Austria,Der Ideenraum,12,not stated,30,,,https://boutiqo.co/stays/henriette-stadthotel-vienna-vienna
 Henriette Stadthotel Vienna,Vienna,Austria,Die Bibliothek,12,not stated,23,,,https://boutiqo.co/stays/henriette-stadthotel-vienna-vienna
+Hotel Altstadt Vienna,Vienna,Austria,level41 Gallery,52,classroom,80,yes,,https://boutiqo.co/stays/hotel-altstadt-vienna-vienna
+Hotel Altstadt Vienna,Vienna,Austria,level41 Lounge,14,classroom,45,,,https://boutiqo.co/stays/hotel-altstadt-vienna-vienna
 Hotel Altstadt Vienna,Vienna,Austria,Grete Wiesenthal Suite,10,not stated,30,,yes,https://boutiqo.co/stays/hotel-altstadt-vienna-vienna
 Hotel Ambassador,Vienna,Austria,Salon Donnerbrunnen,30,u-shape,75,yes,yes,https://boutiqo.co/stays/hotel-ambassador-vienna
 Hotel Ambassador,Vienna,Austria,Salon Lehár,15,u-shape,41,yes,,https://boutiqo.co/stays/hotel-ambassador-vienna
+Hotel Beethoven Wien,Vienna,Austria,Leopold Lounge,10,not stated,25,,yes,https://boutiqo.co/stays/hotel-beethoven-wien-vienna
 Hotel Erzherzog Rainer,Vienna,Austria,Salon,40,not stated,60,yes,,https://boutiqo.co/stays/hotel-erzherzog-rainer-vienna
 Hotel Gilbert,Vienna,Austria,&flora Salon,30,not stated,48,,yes,https://boutiqo.co/stays/hotel-gilbert-vienna
 Hotel Gilbert,Vienna,Austria,Office,10,not stated,24,,yes,https://boutiqo.co/stays/hotel-gilbert-vienna
@@ -1089,6 +1233,11 @@ Hotel Landhaus Fuhrgassl-Huber,Vienna,Austria,Seminarraum,12,not stated,,,yes,ht
 Hotel Motto,Vienna,Austria,Salon 2,20,boardroom,57,yes,yes,https://boutiqo.co/stays/hotel-motto-vienna
 Hotel Motto,Vienna,Austria,Salon 1,40,chairs in rows,48,yes,yes,https://boutiqo.co/stays/hotel-motto-vienna
 Hotel Motto,Vienna,Austria,Salon 1+2,42,not stated,105,yes,yes,https://boutiqo.co/stays/hotel-motto-vienna
+Hotel Schani Wien Hauptbahnhof,Vienna,Austria,Schani's Ground Floor,40,classroom,91,yes,,https://boutiqo.co/stays/hotel-schani-wien-hauptbahnhof-vienna
+Hotel Schani Wien Hauptbahnhof,Vienna,Austria,Rooftop I,32,classroom,63,yes,,https://boutiqo.co/stays/hotel-schani-wien-hauptbahnhof-vienna
+Hotel Schani Wien Hauptbahnhof,Vienna,Austria,Rooftop II,16,classroom,42,yes,,https://boutiqo.co/stays/hotel-schani-wien-hauptbahnhof-vienna
+Hotel Schani Wien Hauptbahnhof,Vienna,Austria,Rooftop I & II,48,classroom,105,yes,,https://boutiqo.co/stays/hotel-schani-wien-hauptbahnhof-vienna
+Hotel Schani Wien Hauptbahnhof,Vienna,Austria,Schani's Boardroom,7,not stated,,,,https://boutiqo.co/stays/hotel-schani-wien-hauptbahnhof-vienna
 Hotel Schwalbe,Vienna,Austria,Seminar-Saal,45,not stated,70,,,https://boutiqo.co/stays/hotel-schwalbe-vienna
 Hotel Secession an der Oper,Vienna,Austria,,22,boardroom,,yes,,https://boutiqo.co/stays/hotel-secession-an-der-oper-vienna
 Hotel Stefanie,Vienna,Austria,Bibliothek,16,not stated,,,,https://boutiqo.co/stays/hotel-stefanie-vienna
@@ -1098,6 +1247,7 @@ Hotel Wandl,Vienna,Austria,Meeting room,8,boardroom,,,yes,https://boutiqo.co/sta
 IMLAUER Hotel Nestroy Wien,Vienna,Austria,,,,,yes,,https://boutiqo.co/stays/imlauer-hotel-nestroy-wien-vienna
 Palais Coburg Residenz,Vienna,Austria,Veranda,26,boardroom,52,,,https://boutiqo.co/stays/palais-coburg-residenz-vienna
 Palais Coburg Residenz,Vienna,Austria,Pavillon,70,not stated,120,,,https://boutiqo.co/stays/palais-coburg-residenz-vienna
+Rainers Hotel Vienna,Vienna,Austria,,20,not stated,60,,yes,https://boutiqo.co/stays/rainers-hotel-vienna-vienna
 Rainers Hotel Vienna,Vienna,Austria,Luce,,,,yes,yes,https://boutiqo.co/stays/rainers-hotel-vienna-vienna
 Rainers Hotel Vienna,Vienna,Austria,Carol,,,,yes,yes,https://boutiqo.co/stays/rainers-hotel-vienna-vienna
 Rainers Hotel Vienna,Vienna,Austria,Rotary,,,,yes,yes,https://boutiqo.co/stays/rainers-hotel-vienna-vienna
