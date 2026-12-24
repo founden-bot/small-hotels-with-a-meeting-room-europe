@@ -15,11 +15,11 @@
 |---|---:|
 | Websites read | 2,166 |
 | Have a room a group can meet in | 816 |
-| of these, state how many bedrooms | 574 |
+| of these, state how many bedrooms | 589 |
 | of these, state how many people the room holds | 595 |
-| state both, and hold 8 people | 416 |
-| state both, and hold 12 people | 388 |
-| state both, and hold 25 people | 241 |
+| state both, and hold 8 people | 426 |
+| state both, and hold 12 people | 397 |
+| state both, and hold 25 people | 248 |
 | say the room has daylight | 289 |
 | say there is a screen or projector | 413 |
 | say lunch or catering comes with a meeting | 345 |
@@ -40,32 +40,32 @@ An empty field means we did not find it on the hotel's website. It does not mean
 | City | Hotels with a meeting room | Hold 12 people by their own numbers | Websites read |
 |---|---:|---:|---:|
 | [Paris](https://boutiqo.co/cities/paris/where-to-stay/team-offsite) | 39 | 22 | 100 |
-| [Barcelona](https://boutiqo.co/cities/barcelona/where-to-stay/team-offsite) | 38 | 17 | 74 |
+| [Barcelona](https://boutiqo.co/cities/barcelona/where-to-stay/team-offsite) | 38 | 19 | 74 |
 | [Milan](https://boutiqo.co/cities/milan/where-to-stay/team-offsite) | 34 | 16 | 72 |
 | [London](https://boutiqo.co/cities/london/where-to-stay/team-offsite) | 32 | 16 | 74 |
 | [Prague](https://boutiqo.co/cities/prague/where-to-stay/team-offsite) | 32 | 19 | 69 |
 | [Rome](https://boutiqo.co/cities/rome/where-to-stay/team-offsite) | 31 | 15 | 83 |
 | [Krakow](https://boutiqo.co/cities/krakow/where-to-stay/team-offsite) | 29 | 17 | 46 |
-| [Vienna](https://boutiqo.co/cities/vienna/where-to-stay/team-offsite) | 29 | 18 | 73 |
-| [Budapest](https://boutiqo.co/cities/budapest/where-to-stay/team-offsite) | 24 | 18 | 57 |
-| [Lisbon](https://boutiqo.co/cities/lisbon/where-to-stay/team-offsite) | 24 | 11 | 76 |
+| [Vienna](https://boutiqo.co/cities/vienna/where-to-stay/team-offsite) | 29 | 19 | 73 |
+| [Budapest](https://boutiqo.co/cities/budapest/where-to-stay/team-offsite) | 24 | 19 | 57 |
+| [Lisbon](https://boutiqo.co/cities/lisbon/where-to-stay/team-offsite) | 24 | 12 | 76 |
 | [Florence](https://boutiqo.co/cities/florence/where-to-stay/team-offsite) | 23 | 10 | 75 |
 | [Munich](https://boutiqo.co/cities/munich/where-to-stay/team-offsite) | 21 | 8 | 62 |
 | [Amsterdam](https://boutiqo.co/cities/amsterdam/where-to-stay/team-offsite) | 19 | 9 | 65 |
 | [Bologna](https://boutiqo.co/cities/bologna/where-to-stay/team-offsite) | 19 | 9 | 25 |
 | [Salzburg](https://boutiqo.co/cities/salzburg/where-to-stay/team-offsite) | 18 | 9 | 42 |
 | [Athens](https://boutiqo.co/cities/athens/where-to-stay/team-offsite) | 17 | 4 | 65 |
-| [Cologne](https://boutiqo.co/cities/cologne/where-to-stay/team-offsite) | 17 | 8 | 38 |
+| [Cologne](https://boutiqo.co/cities/cologne/where-to-stay/team-offsite) | 17 | 9 | 38 |
 | [Madrid](https://boutiqo.co/cities/madrid/where-to-stay/team-offsite) | 17 | 4 | 31 |
 | [Berlin](https://boutiqo.co/cities/berlin/where-to-stay/team-offsite) | 16 | 6 | 37 |
-| [Dublin](https://boutiqo.co/cities/dublin/where-to-stay/team-offsite) | 15 | 9 | 33 |
+| [Dublin](https://boutiqo.co/cities/dublin/where-to-stay/team-offsite) | 15 | 10 | 33 |
 | [Palma de Mallorca](https://boutiqo.co/cities/palma-de-mallorca/where-to-stay/team-offsite) | 15 | 5 | 44 |
 | [Venice](https://boutiqo.co/cities/venice/where-to-stay/team-offsite) | 15 | 2 | 76 |
 | [Copenhagen](https://boutiqo.co/cities/copenhagen/where-to-stay/team-offsite) | 14 | 4 | 23 |
-| [Lyon](https://boutiqo.co/cities/lyon/where-to-stay/team-offsite) | 13 | 6 | 24 |
+| [Lyon](https://boutiqo.co/cities/lyon/where-to-stay/team-offsite) | 13 | 7 | 24 |
 | [Seville](https://boutiqo.co/cities/seville/where-to-stay/team-offsite) | 13 | 6 | 45 |
 | [Split](https://boutiqo.co/cities/split/where-to-stay/team-offsite) | 13 | 7 | 37 |
-| [Stockholm](https://boutiqo.co/cities/stockholm/where-to-stay/team-offsite) | 13 | 9 | 20 |
+| [Stockholm](https://boutiqo.co/cities/stockholm/where-to-stay/team-offsite) | 13 | 10 | 20 |
 | [Zurich](https://boutiqo.co/cities/zurich/where-to-stay/team-offsite) | 13 | 5 | 25 |
 | [Bruges](https://boutiqo.co/cities/bruges/where-to-stay/team-offsite) | 12 | 6 | 27 |
 
