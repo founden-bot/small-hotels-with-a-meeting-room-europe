@@ -2,8 +2,8 @@ hotel,city,country,room,people,set_up,floor_area_m2,daylight,screen,boutiqo_page
 Ambassade Hotel,Amsterdam,Netherlands,The Gallery,24,boardroom,82,yes,yes,https://boutiqo.co/stays/ambassade-hotel-amsterdam
 Apollofirst Boutique Hotel,Amsterdam,Netherlands,The Meeting Room,12,boardroom,,yes,yes,https://boutiqo.co/stays/apollofirst-boutique-hotel-amsterdam
 Boutique Hotel Albus Amsterdam Centre,Amsterdam,Netherlands,Private meeting room,8,not stated,,,,https://boutiqo.co/stays/boutique-hotel-albus-amsterdam-centre-amsterdam
-Chasse Boutique Hotel,Amsterdam,Netherlands,Salon 60,60,not stated,,,,https://boutiqo.co/stays/chasse-boutique-hotel-amsterdam
-Chasse Boutique Hotel,Amsterdam,Netherlands,Salon 90,90,not stated,,,,https://boutiqo.co/stays/chasse-boutique-hotel-amsterdam
+Chasse Residency Hotel,Amsterdam,Netherlands,Salon 60,60,not stated,,,,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam
+Chasse Residency Hotel,Amsterdam,Netherlands,Salon 90,90,not stated,,,,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam
 De L'Europe Amsterdam,Amsterdam,Netherlands,Private room,60,not stated,80,,yes,https://boutiqo.co/stays/de-l-europe-amsterdam-amsterdam
 Dikker & Thijs Hotel,Amsterdam,Netherlands,Prinsengracht,8,not stated,,yes,yes,https://boutiqo.co/stays/dikker-thijs-hotel-amsterdam
 Hotel Arena,Amsterdam,Netherlands,Studio 2,12,not stated,30,yes,,https://boutiqo.co/stays/hotel-arena-amsterdam
@@ -38,8 +38,6 @@ YUST Antwerp,Antwerp,Belgium,Freddie,12,not stated,24,,yes,https://boutiqo.co/st
 YUST Antwerp,Antwerp,Belgium,Mercury,14,not stated,30,,yes,https://boutiqo.co/stays/yust-antwerp-antwerp
 YUST Antwerp,Antwerp,Belgium,Fire Pit,25,not stated,50,,yes,https://boutiqo.co/stays/yust-antwerp-antwerp
 Airotel Stratos Vassilikos Hotel,Athens,Greece,Penthouse Suite,8,boardroom,,,yes,https://boutiqo.co/stays/airotel-stratos-vassilikos-hotel-athens
-Athenaeum Grand Hotel,Athens,Greece,,30,not stated,,,,https://boutiqo.co/stays/athenaeum-grand-hotel-athens
-Athenaeum Grand Hotel,Athens,Greece,,60,not stated,,,,https://boutiqo.co/stays/athenaeum-grand-hotel-athens
 Athenaeum Grand Hotel,Athens,Greece,,120,not stated,,,,https://boutiqo.co/stays/athenaeum-grand-hotel-athens
 Athens Avenue Hotel,Athens,Greece,Conference hall,200,not stated,,,,https://boutiqo.co/stays/athens-avenue-hotel-athens
 Athens Cypria Hotel,Athens,Greece,Conference room,60,not stated,,,,https://boutiqo.co/stays/athens-cypria-hotel-athens
@@ -113,8 +111,6 @@ Olivia Plaza Hotel,Barcelona,Spain,Barcelona Room,,,45,,,https://boutiqo.co/stay
 Primero Primera – Hotel & Club,Barcelona,Spain,,25,chairs in rows,90,,,https://boutiqo.co/stays/primero-primera-hotel-club-barcelona
 Serras Barcelona,Barcelona,Spain,El Privado,14,not stated,,,,https://boutiqo.co/stays/serras-barcelona-barcelona
 Serras Barcelona,Barcelona,Spain,Le Nine,30,not stated,64,yes,,https://boutiqo.co/stays/serras-barcelona-barcelona
-Seventy Barcelona,Barcelona,Spain,Twin One,60,not stated,73,yes,,https://boutiqo.co/stays/seventy-barcelona-barcelona
-Seventy Barcelona,Barcelona,Spain,Twin Two,100,not stated,136,yes,,https://boutiqo.co/stays/seventy-barcelona-barcelona
 The Corner Hotel,Barcelona,Spain,MUMA,30,not stated,45,yes,,https://boutiqo.co/stays/the-corner-hotel-barcelona
 U232 Hotel,Barcelona,Spain,Gaudí Room,70,not stated,,yes,yes,https://boutiqo.co/stays/u232-hotel-barcelona
 U232 Hotel,Barcelona,Spain,Miró Room,25,not stated,,,yes,https://boutiqo.co/stays/u232-hotel-barcelona
@@ -271,9 +267,7 @@ Mirage Medic Hotel,Budapest,Hungary,Multifunctional meeting room,40,not stated,5
 Prestige Hotel Budapest,Budapest,Hungary,,40,not stated,,,yes,https://boutiqo.co/stays/prestige-hotel-budapest-budapest
 Stories Boutique Hotel,Budapest,Hungary,Event space,90,chairs in rows,110,,yes,https://boutiqo.co/stays/stories-boutique-hotel-budapest
 The Hotel Unforgettable - Hotel Tiliana by Homoky Hotels & Spa,Budapest,Hungary,,,,,yes,,https://boutiqo.co/stays/the-hotel-unforgettable-hotel-tiliana-by-homoky-hotels-spa-budapest
-CityClass Hotel Alter Markt,Cologne,Germany,,34,not stated,49,,,https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne
 CityClass Hotel Alter Markt,Cologne,Germany,,18,not stated,28,yes,,https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne
-CityClass Hotel Alter Markt,Cologne,Germany,,28,not stated,42,yes,,https://boutiqo.co/stays/cityclass-hotel-alter-markt-cologne
 Classic Hotel Harmonie,Cologne,Germany,Ursula,,,,yes,,https://boutiqo.co/stays/classic-hotel-harmonie-cologne
 Classic Hotel Harmonie,Cologne,Germany,,150,not stated,,,,https://boutiqo.co/stays/classic-hotel-harmonie-cologne
 Classik Hotel Antonius Köln City,Cologne,Germany,Meeting room,14,not stated,,yes,,https://boutiqo.co/stays/classik-hotel-antonius-koln-city-cologne
@@ -410,10 +404,6 @@ La Casa de la Trinidad,Granada,Spain,La Romanilla,20,not stated,,,,https://bouti
 Boston Hotel HH,Hamburg,Germany,Business Room,10,not stated,34,yes,yes,https://boutiqo.co/stays/boston-hotel-hh-hamburg
 Boston Hotel HH,Hamburg,Germany,,20,not stated,54,yes,yes,https://boutiqo.co/stays/boston-hotel-hh-hamburg
 Boston Hotel HH,Hamburg,Germany,Business Lounge,30,not stated,64,yes,yes,https://boutiqo.co/stays/boston-hotel-hh-hamburg
-east Hotel Hamburg,Hamburg,Germany,Sun,20,not stated,49,yes,,https://boutiqo.co/stays/east-hotel-hamburg-hamburg
-east Hotel Hamburg,Hamburg,Germany,Cinnamon,20,not stated,27,yes,,https://boutiqo.co/stays/east-hotel-hamburg-hamburg
-east Hotel Hamburg,Hamburg,Germany,Lemon,20,not stated,37,yes,,https://boutiqo.co/stays/east-hotel-hamburg-hamburg
-east Hotel Hamburg,Hamburg,Germany,Pepper,22,not stated,41,yes,,https://boutiqo.co/stays/east-hotel-hamburg-hamburg
 Gastwerk Hotel Hamburg,Hamburg,Germany,Blue Library,16,not stated,50,yes,yes,https://boutiqo.co/stays/gastwerk-hotel-hamburg-hamburg
 Hotel Engel,Hamburg,Germany,,50,not stated,,,,https://boutiqo.co/stays/hotel-engel-hamburg
 Hotel Wedina an der Alster,Hamburg,Germany,Brigitte Kronauer,15,not stated,19,yes,,https://boutiqo.co/stays/hotel-wedina-an-der-alster-hamburg
@@ -434,7 +424,6 @@ Villa Viva Hotel Hamburg,Hamburg,Germany,Cloud,20,chairs in rows,30,,,https://bo
 Villa Viva Hotel Hamburg,Hamburg,Germany,Waterfall,20,chairs in rows,40,,,https://boutiqo.co/stays/villa-viva-hotel-hamburg-hamburg
 Villa Viva Hotel Hamburg,Hamburg,Germany,Lake,20,not stated,32,,,https://boutiqo.co/stays/villa-viva-hotel-hamburg-hamburg
 Villa Viva Hotel Hamburg,Hamburg,Germany,Ocean,36,chairs in rows,67,,,https://boutiqo.co/stays/villa-viva-hotel-hamburg-hamburg
-Hotel AX,Helsinki,Finland,AX Rouge,16,not stated,,,yes,https://boutiqo.co/stays/hotel-ax-helsinki
 Hotel Fabian,Helsinki,Finland,Fabbarium,12,not stated,,yes,yes,https://boutiqo.co/stays/hotel-fabian-helsinki
 Hotel Haaga Central Park,Helsinki,Finland,Koivikko,12,not stated,36,,yes,https://boutiqo.co/stays/hotel-haaga-central-park-helsinki
 Hotel Haaga Central Park,Helsinki,Finland,Rinne,10,not stated,18,,yes,https://boutiqo.co/stays/hotel-haaga-central-park-helsinki
